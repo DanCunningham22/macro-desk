@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T07:19:00-05:00",
+  "updated": "2026-11-30T07:21:00-05:00",
   "scans": [
     {
       "date": "2026-10-13",
@@ -72,6 +72,10 @@
     {
       "date": "2026-11-27",
       "summary": "One new idea. The FDA pushed Vertex's povetacicept decision for IgA nephropathy out to as late as Feb 28, 2027, which gives Vera Therapeutics' newly launched TRUTAKNA up to three more months as the only approved dual BAFF/APRIL inhibitor. Examined and rejected: Nvidia's reported halt of server shipments to Malaysia, Singapore, Thailand and Indonesia and the stalled $7.8 billion of Chinese-tenant data-center loans (no US-listed name with verifiable exposure; Supermicro's regional revenue could not be confirmed), Pharming's RUCONEST production pause (the main oral alternative, KalVista, is now owned by Chiesi), Samsung and DB HiTek 8-inch foundry price increases (rises date back to March; Tower trades on silicon photonics), the Ras Tanura attack and Hormuz mine strikes (first-order oil, Brent already up 3.5%), Ero Copper's Tucumã suspension (first-order), Alvotech's golimumab injunction (granted in October), and the proposed Section 301 tariffs (proposals only). Open idea check: no new kill conditions confirmed; current quotes could not be opened, so the UCTT-vs-AMAT, NTSK-vs-IGV and LXU-vs-CF tests and the RBOB and TTF thresholds could not be checked."
+    },
+    {
+      "date": "2026-11-30",
+      "summary": "One new idea. A Reuters survey quantified a surge in October breach volumes and an incident-response capacity crunch, connected to Rapid7's managed detection and response business ahead of security-software earnings this week. Examined and rejected: Congo's cobalt export suspension taking effect (announced Nov 23, Chinese cobalt shares already moved) and the Wood Mackenzie warning on sulphur supply for Indonesian HPAL nickel (no clean US-listed exposure), Thailand's ban on exports of chemicals used in Myanmar rare-earth mining (chemical list not public and sources disagree on where the reagents come from), the Spanish election (bank shares rallied in Europe before the US open), Gigabyte's traced Blackwell servers and talk of tighter chip controls, the Clariant-Ashland deal at a 4% premium, renewed Houthi attacks on Saudi energy sites and Russian refinery outages (first-order oil and fuel moves), and further Chinese US-soybean purchases. Open idea check: no kill conditions confirmed; TTF stayed near EUR 84-86/MWh, the 10-year yield near 4.93% and Anthropic closed Nov 27 at $91.88, above the WULF threshold; RBOB, ASX-vs-SOXX and other price tests could not be checked."
     }
   ],
   "ideas": [
@@ -926,6 +930,34 @@
       "priced_in": "Vertex fell about 7.3% to $522.99 before the open on Nov 27, the first session after the Nov 25 after-hours release. No coverage found linked the delay to Vera, but it is the obvious competitor, so part of the gain may come at the open. VERA quote pages that could be opened were stale (latest close found $28.30 on Oct 26), so its Nov 25 close and pre-market move are unknown. The delay is up to three months and the FDA did not reject povetacicept; Vera's cash was $384 million at Sep 30 with a $75 million debt draw in October, so dilution risk remains, and the biotech tape follows the broader AI-led rally.",
       "kill": "The FDA approves povetacicept before Dec 31, 2026, Vera reports weaker-than-expected TRUTAKNA uptake or announces an equity raise, or VERA trails the XBI biotech ETF by more than 10% over the horizon.",
       "book": "Diversifies: a small-cap biotech launch story with no link to AI capex or the book's holdings."
+    },
+    {
+      "id": "2026-11-30-breachsurge-rpd",
+      "published": "2026-11-30T07:21:00-05:00",
+      "theme": "AI breach surge",
+      "event": "A Reuters survey of 16 incident-response, tech and insurance firms published Nov 30 found October breach volumes up 30% to 100% versus a year earlier, with responders such as Sygnia turning away clients for lack of capacity; Rapid7 reported October incidents up 41% year on year.",
+      "source": {
+        "title": "Exclusive: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge (Reuters via WSAU)",
+        "url": "https://wsau.com/2026/11/30/exclusive-overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge"
+      },
+      "source2": {
+        "title": "Rapid7 announces third quarter 2026 financial results",
+        "url": "https://finviz.com/news/415838/rapid7-announces-third-quarter-2026-financial-results"
+      },
+      "chain": [
+        "October incident volumes rose sharply across responders: Kroll +72%, LevelBlue +60%, Rapid7 +41%, Cisco more than double its 2026 average, and GuidePoint a fivefold rise in incident-response calls.",
+        "When incident-response teams run out of capacity, breached companies shift toward retained and managed detection and response contracts so that help is guaranteed next time.",
+        "Rapid7 is a managed detection and response provider with ARR of $819.7 million, guided down about 3% for Q4, and a market value of about $1.2 billion at roughly 9 times forward earnings, so a small lift in MDR bookings changes the shrinking-ARR story.",
+        "Rapid7 is a less-covered small cap whose peers CrowdStrike, Rubrik (Nov 30 after the close) and SentinelOne (about Dec 3) report this week, giving the market several chances to connect record incident demand to MDR names."
+      ],
+      "ticker": "RPD",
+      "name": "Rapid7",
+      "side": "long",
+      "horizon": 10,
+      "conviction": 1,
+      "priced_in": "RPD closed at $17.07 on Nov 27, up 7.2% that day and near its 52-week high of $18.56 after a rise from a low of $4.97, so a large part of the AI-security rerating has already happened. The Reuters piece came out before the Nov 30 open and is the first to quantify October volumes across firms. Rapid7 also said severe incidents stayed level, Sophos and Huntress saw flat counts, and Rapid7's Q3 revenue fell 2.5% with professional services revenue down to $6.3 million, so incident work alone is small.",
+      "kill": "Rubrik, CrowdStrike or SentinelOne report this week without citing higher incident or ransomware-driven demand, Rapid7 cuts its Q4 ARR guide of about $812 million, or RPD trails the IGV software ETF by more than 8% over the horizon.",
+      "book": "Partly adds: a small-cap security software name that rises with AI adoption, though it is not an AI-capex supplier like most of the book."
     }
   ]
 }
