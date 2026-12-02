@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T08:56Z",
+ "updated": "2026-12-02T12:33Z",
  "log": [
   "FRED DGS10 failed: TimeoutError: The read operation timed out",
   "FRED keyless endpoint unreachable; using primary-source fallbacks",
   "FRED: 0/13 series",
   "fallback Treasury failed: HTTPError: HTTP Error 404: Not Found",
-  "sources: DFEDTARU=New York Fed, RRPONTSYD=New York Fed, WTREGEN=Treasury Fiscal Data, WALCL=New York Fed SOMA, VIXCLS=Yahoo ^VIX, SP500=Yahoo ^GSPC, DCOILWTICO=Yahoo CL=F, DTWEXBGS=Yahoo DX-Y.NYB, BAMLH0A0HYM2=Estimated from HYG vs IEF, anchored to FRED 2026-11-30",
+  "sources: DFEDTARU=New York Fed, RRPONTSYD=New York Fed, WTREGEN=Treasury Fiscal Data, WALCL=New York Fed SOMA, VIXCLS=Yahoo ^VIX, SP500=Yahoo ^GSPC, DCOILWTICO=Yahoo CL=F, DTWEXBGS=Yahoo DX-Y.NYB, BAMLH0A0HYM2=Estimated from HYG vs IEF, anchored to FRED 2026-12-01",
   "macro series available: 9/13",
   "prices: 69 tickers",
   "betas skipped: missing factor series",
