@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T07:21:00-05:00",
+  "updated": "2026-12-02T07:32:00-05:00",
   "scans": [
     {
       "date": "2026-10-13",
@@ -80,6 +80,10 @@
     {
       "date": "2026-12-01",
       "summary": "One new idea. The Nov 28 Los Angeles earthquake shut core gasoline and jet units at Chevron's El Segundo refinery according to Wood Mackenzie, connected to PBF Energy, the listed refiner with the most California capacity. Examined and rejected: Summit's HARMONi-3 win over Keytruda (peer read-through already priced, with Crescent Biopharma up about 40% and BioNTech up on Nov 30), Rubrik's sell-off on a Q4 revenue guide below Q3, the FT report that OpenAI is struggling to close a $20 billion round (no verified counterparty figures), USTR's proposed Section 301 overcapacity tariffs on 14 economies (announced Nov 25, proposals only), Nvidia's new location checks for overseas cloud customers, Ero Copper's Tucuma halt (Ero already down), Korea's November export surge (Kospi already up 6%), Anthropic's lattice-cryptography findings and the Bloom Energy fuel-cell report (first-order moves). Open idea check: no kill conditions confirmed; Rubrik cited increased customer interest in cyber resilience against AI-driven attacks rather than incident volumes, the 10-year yield stayed near 4.93% with a December Fed hike priced, and RBOB, TTF, ammonia and ASX-vs-SOXX tests could not be checked."
+    },
+    {
+      "date": "2026-12-02",
+      "summary": "One new idea. Core Natural Resources idled its Leer South High-Vol A coking coal mine on Dec 1 to fight combustion, connected to Alpha Metallurgical Resources, the largest substitute supplier, whose shares were flat that day and whose 2027 met volume is mostly uncommitted. Examined and rejected: argenx's EMPASSION win over IVIg in MMN (read-through to Grifols depends on CIDP data due in 2H27), Indonesia's 2027 nickel ore quota of 225-250 million tonnes (no clean US-listed exposure), Thailand's border controls on rare-earth processing chemicals (affects Shan State mines only), Nyrstar's Budel zinc halt (zinc already jumped Nov 26), the House passage of the permitting overhaul (Quanta and Vestas already up), Hormuz mine claims and the oil jump (crowded and disputed), and Marvell, Credo, Okta and NetApp results (first-order). Open idea check: the Clearfield short hit its kill condition (CLFD about 18% ahead of SPY); no other kill conditions confirmed, with El Segundo restart timing, ammonia settlements and the ASX-vs-SOXX test not checkable."
     }
   ],
   "ideas": [
@@ -903,7 +907,7 @@
       "side": "short",
       "horizon": 20,
       "conviction": 1,
-      "priced_in": "Dycom fell about 16% on the warning, but no coverage found linked it to fiber-equipment suppliers. CLFD entered its Nov 10 report at $30.55 and had fallen about 12.7% on a Nov 5 BEAD-related item; its moves since Nov 10 could not be opened. About $40 million of the fiscal 2027 guide comes from a hyperscale data-center customer, which the FTTH slowdown does not touch, and Clearfield has $157 million of cash and no debt, so the downside is limited to the broadband part. Dycom still expects fiscal 2028 FTTH revenue above fiscal 2026 levels and communications revenue up mid-single digits.",
+      "priced_in": "Dycom fell about 16% on the warning, but no coverage found linked it to fiber-equipment suppliers. CLFD entered its Nov 10 report at $30.55 and had fallen about 12.7% on a Nov 5 BEAD-related item; its moves since Nov 10 could not be opened. About $40 million of the fiscal 2027 guide comes from a hyperscale data-center customer, which the FTTH slowdown does not touch, and Clearfield has $157 million of cash and no debt, so the downside is limited to the broadband part. Dycom still expects fiscal 2028 FTTH revenue above fiscal 2026 levels and communications revenue up mid-single digits. Update Dec 2: Kill condition met for this short. Scoring data through the Dec 1 close show CLFD up about 24% since entry and about 18% ahead of SPY, beyond the 10% outperformance limit.",
       "kill": "Clearfield reaffirms or raises its fiscal 2027 guidance with higher broadband bookings, a major US carrier announces a larger 2027 fiber-passings target, or CLFD beats SPY by more than 10% over the horizon.",
       "book": "Diversifies: a short on telecom fiber construction; its data-center line ties it slightly to AI capex, so it offsets a little of the book's AI exposure."
     },
@@ -990,6 +994,34 @@
       "priced_in": "PBF closed at $61.46 on Nov 20, down from about $87 in mid-October as crude and cracks fell (WTI fell about 21% in November). Chevron shares were up about 0.5% on Nov 30 and no market story connected the outage to PBF; PBF's Nov 27 and Nov 30 moves could not be checked because quote pages were stale or blocked during the scan. Risks: PBF's own Torrance plant, about 5 miles from the epicenter, was seen flaring and has not commented; the Oct 2025 El Segundo hydrocracker fire raised LA jet fuel about 30 cents but left pump prices unchanged a week later; and the unit outages rest on Wood Mackenzie, not Chevron.",
       "kill": "Chevron or OPIS reports the El Segundo FCC and hydrocracker back at normal rates before Dec 7, PBF discloses quake damage or an outage at Torrance, or PBF trails the XLE energy ETF by more than 8% over the horizon.",
       "book": "Diversifies: a refiner tied to West Coast fuel margins, with no link to the book's AI-capex factor."
+    },
+    {
+      "id": "2026-12-02-hvacoal-amr",
+      "published": "2026-12-02T07:32:00-05:00",
+      "theme": "Met coal outage",
+      "event": "Core Natural Resources said on Dec 1 that it has idled its Leer South mine in West Virginia and is preparing to extinguish combustion-related activity there; the same mine was idle from Jan 13, 2025 until longwall mining resumed nearly a year later.",
+      "source": {
+        "title": "Core Natural Resources press release: Core takes steps to address combustion-related activity at its Leer South mine (SEC Exhibit 99.1, Dec 1, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1710366/000171036626000071/cnr8-k12012026xexhibit991.htm"
+      },
+      "source2": {
+        "title": "Coal Age: Core addresses combustion-related activity at Leer South",
+        "url": "https://www.coalage.com/departments/breaking-news/core-addresses-combustion-related-activity-at-leer-south/"
+      },
+      "chain": [
+        "Leer South is a longwall mine rated at up to 4 million short tons a year of High-Vol A coking coal, against Core's 2026 coking coal guidance of 9.0-9.5 million tons, so the idling removes up to about 40% of Core's met volume.",
+        "Core gave no restart date, and the last combustion event kept the longwall down for nearly a year, so steelmakers and traders that buy Leer South coal need replacement High-Vol A tons while 2027 supply is still being contracted.",
+        "The nearest substitutes are other Central Appalachian high-vol producers, the largest of which is Alpha Metallurgical Resources, the biggest US met coal miner, which guides 13.1-14.1 million met tons for 2027.",
+        "Only 26% of Alpha's 2027 met volume is committed (just 0.1 million export tons), and its Q3 cost of $106.93/t against a $121.09/t realization leaves earnings highly geared to any lift in high-vol prices, so AMR gains more from the lost supply than larger, diversified miners."
+      ],
+      "ticker": "AMR",
+      "name": "Alpha Metallurgical Resources",
+      "side": "long",
+      "horizon": 20,
+      "conviction": 2,
+      "priced_in": "AMR closed at $148.12 on Dec 1, down 0.34% on the day Core announced the idling, so the market has not connected the outage to the main substitute supplier; AMR trades near its 52-week low of $133.64 (high $253.82) after met coal and miner shares fell with the November commodity selloff. Risks: met coal indices fell on weak steel demand in late November, Leer South's tons are a small share of the seaborne coking coal market, so the price effect may stay limited to US high-vol grades, and Core could restart faster than in 2025 if the combustion is contained early.",
+      "kill": "Core reports Leer South's longwall back in production before Dec 31, Alpha cuts its 2027 met shipment or pricing guidance, or AMR trails SPY by more than 8% over the horizon.",
+      "book": "Diversifies: a met coal producer tied to steel demand and Appalachian supply, with no AI-capex link; only a faint overlap with CAT through mining activity."
     }
   ]
 }
