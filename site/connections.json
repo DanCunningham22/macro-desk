@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T07:32:00-05:00",
+  "updated": "2026-12-03T07:52:00-05:00",
   "scans": [
     {
       "date": "2026-10-13",
@@ -84,6 +84,10 @@
     {
       "date": "2026-12-02",
       "summary": "One new idea. Core Natural Resources idled its Leer South High-Vol A coking coal mine on Dec 1 to fight combustion, connected to Alpha Metallurgical Resources, the largest substitute supplier, whose shares were flat that day and whose 2027 met volume is mostly uncommitted. Examined and rejected: argenx's EMPASSION win over IVIg in MMN (read-through to Grifols depends on CIDP data due in 2H27), Indonesia's 2027 nickel ore quota of 225-250 million tonnes (no clean US-listed exposure), Thailand's border controls on rare-earth processing chemicals (affects Shan State mines only), Nyrstar's Budel zinc halt (zinc already jumped Nov 26), the House passage of the permitting overhaul (Quanta and Vestas already up), Hormuz mine claims and the oil jump (crowded and disputed), and Marvell, Credo, Okta and NetApp results (first-order). Open idea check: the Clearfield short hit its kill condition (CLFD about 18% ahead of SPY); no other kill conditions confirmed, with El Segundo restart timing, ammonia settlements and the ASX-vs-SOXX test not checkable."
+    },
+    {
+      "date": "2026-12-03",
+      "summary": "Two new ideas. The Dec 2 ONCD/NSA/CISA statement that AI models produced findings affecting some cryptography in use, backed by eight large tech companies, is connected to Lattice Semiconductor's CNSA 2.0 root-of-trust FPGAs, and the first NAND contract price decline in 23 months is connected to Everpure's flash-cost-squeezed margin. Examined and rejected: security-software and crypto names (first-order, moved before the open), Huang's testimony on diverted chips, Salesforce, Snowflake, Five Below, American Eagle and Blue Bird results (company-specific), Russia's refinery collapse and record diesel imports (ongoing since October), Cochilco's cut to Chile's 2026 copper output (Southern Copper and Freeport already up about 10% in five sessions), Russia's extended sulphur export ban and China's legged-robot export licences (no clean US-listed exposure), and preliminary US anti-dumping duties on air compressors. Open idea check: no kill conditions confirmed; Netskope beat and raised its outlook after the Dec 2 close, SentinelOne reports after the Dec 3 close (RPD test), and TTF stayed near EUR 84-87/MWh; RBOB, El Segundo, ammonia and Leer South tests could not be checked."
     }
   ],
   "ideas": [
@@ -1022,6 +1026,62 @@
       "priced_in": "AMR closed at $148.12 on Dec 1, down 0.34% on the day Core announced the idling, so the market has not connected the outage to the main substitute supplier; AMR trades near its 52-week low of $133.64 (high $253.82) after met coal and miner shares fell with the November commodity selloff. Risks: met coal indices fell on weak steel demand in late November, Leer South's tons are a small share of the seaborne coking coal market, so the price effect may stay limited to US high-vol grades, and Core could restart faster than in 2025 if the combustion is contained early.",
       "kill": "Core reports Leer South's longwall back in production before Dec 31, Alpha cuts its 2027 met shipment or pricing guidance, or AMR trails SPY by more than 8% over the horizon.",
       "book": "Diversifies: a met coal producer tied to steel demand and Appalachian supply, with no AI-capex link; only a faint overlap with CAT through mining activity."
+    },
+    {
+      "id": "2026-12-03-pqcrush-lscc",
+      "published": "2026-12-03T07:52:00-05:00",
+      "theme": "Post-quantum push",
+      "event": "On Dec 2 the Office of the National Cyber Director, the NSA and CISA said frontier AI models had produced findings affecting the security of some cryptography in use and urged an expeditious move to NIST post-quantum standards; the NSA separately told owners of national security systems to accelerate the transition, and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said organizations should migrate as soon as possible.",
+      "source": {
+        "title": "Cloudnews: Big Tech backs faster post-quantum cryptography move (joint ONCD/NSA/CISA statement, Dec 2, 2026)",
+        "url": "https://cloudnews.tech/joint-statement-post-quantum-cryptography-amazon-apple-google-microsoft-openai-anthropic/"
+      },
+      "source2": {
+        "title": "Lattice press release: Lattice launches industry-first PQC-ready FPGA family MachXO5-NX TDQ",
+        "url": "https://www.businesswire.com/news/home/20251013522544/en"
+      },
+      "chain": [
+        "The Dec 2 statement and NSA note turn post-quantum migration from a 2030-2035 compliance date (EO 14412, NIST IR 8547) into an urgent task, starting with national security systems, which must follow the NSA's CNSA 2.0 algorithm suite.",
+        "Key exchange in TLS can be switched in software, but servers and network gear check their own firmware with keys held in a hardware root of trust, which generally cannot be upgraded in the field, so CNSA 2.0 secure boot needs new silicon on the next board design.",
+        "Lattice's MachXO5-NX TDQ secure control FPGAs, shipping to communications and compute customers since October 2025, are marketed as the first with full CNSA 2.0 support (ML-DSA, ML-KEM and hash-based LMS and XMSS), and its Sentry firmware-resilience stack for AI data centers gained PQC in October 2026.",
+        "Hash-based LMS and XMSS also hedge the theoretical weakness Anthropic described on Dec 1 in the lattice math behind two NIST standards, which makes LSCC the listed hardware supplier most directly placed for accelerated root-of-trust redesigns, outside the security-software basket that moved first."
+      ],
+      "ticker": "LSCC",
+      "name": "Lattice Semiconductor",
+      "side": "long",
+      "horizon": 10,
+      "conviction": 1,
+      "priced_in": "Security software moved first: Cloudflare, Palo Alto Networks and CrowdStrike were up about 10%, 8% and 6% before the Dec 3 open, and bitcoin fell about 10%. LSCC closed at $121.81 on Dec 2 (+0.09%), before the company statement circulated, but had already risen from $98.31 on Nov 20 in the AI-chip rebound; its Dec 3 pre-market quote could not be opened. PQC devices are a small share of revenue today and design-ins take quarters, so the idea relies on the market re-rating the hardware root-of-trust angle, and the agencies said the advances pose no immediate and widespread threat.",
+      "kill": "The NSA, CISA or the AI companies clarify that the findings do not affect deployed public-key cryptography and security stocks give back their Dec 3 gains, Lattice says PQC-capable devices will not be material to 2027 revenue, or LSCC trails the SOXX semiconductor ETF by more than 8% over the horizon.",
+      "book": "Adds to the AI-capex and semiconductor factor through server and switch boards; no direct overlap with holdings, though INTC and JBL sit in the same server supply chain."
+    },
+    {
+      "id": "2026-12-03-nandturn-p",
+      "published": "2026-12-03T07:52:00-05:00",
+      "theme": "NAND price turn",
+      "event": "DRAMeXchange's November contract prices showed 128Gb MLC NAND down 8.0% to $28.20 from $30.60, the first monthly drop in 23 months, while TrendForce forecasts NAND contract prices falling 0-5% in 1Q27 with all product categories declining from 2Q27.",
+      "source": {
+        "title": "Shattered: NAND contract price falls 8% after 23 months; PC DRAM hits record (DRAMeXchange November data, Dec 3, 2026)",
+        "url": "https://shattered.io/nand-contract-price-falls-8-percent-first-drop-23-months-pc-dram-record-dec-3/"
+      },
+      "source2": {
+        "title": "TrendForce: NAND Flash prices set to decline in 2027 as Chinese CSP order cuts outweigh North American demand growth (Nov 19, 2026)",
+        "url": "https://www.trendforce.com/presscenter/news/20261119-13314.html"
+      },
+      "chain": [
+        "Everpure's non-GAAP gross margin fell to 69.2% in its October quarter from 74.1% a year earlier, as NAND and other component costs per terabyte rose to levels management said were last seen a decade ago and it steered core product margin to the low end of its 65-70% range.",
+        "On Nov 18 management expected component costs to stabilize late in the year and stay high into 2027, and said that when flash prices fall it can 'easily get to the higher end' of that range.",
+        "The first NAND contract decline in 23 months and TrendForce's call for falling prices from 1Q27 point to cost relief arriving earlier than Everpure guided, while a second top-five hyperscaler ramps its DirectFlash design.",
+        "Everpure (P), an all-flash storage maker whose margins were squeezed by flash costs, gains from the same NAND turn that hurts the memory makers, a read-through that gets less attention than the hit to Micron and SanDisk."
+      ],
+      "ticker": "P",
+      "name": "Everpure (formerly Pure Storage)",
+      "side": "long",
+      "horizon": 20,
+      "conviction": 1,
+      "priced_in": "TrendForce's 2027 forecast has been public since Nov 19 and NAND spot prices had already fallen more than 20%, so the direction is known; P closed at $106.15 on Nov 30, up about $14 in a week but about 33% below its 52-week high of $157.57, and its Dec 1-2 closes could not be opened. Management cut product prices for its January quarter and said share gains come before near-term margin, so part of any cost relief may go to customers, and the November decline was in MLC NAND rather than the enterprise grades Everpure uses.",
+      "kill": "Micron's mid-December results or TrendForce's December contract data show NAND contract prices rising again, Everpure guides gross margin lower at its next update, or P trails SPY by more than 10% over the horizon.",
+      "book": "Adds to the AI-capex factor through hyperscaler storage demand; no direct overlap with holdings."
     }
   ]
 }
