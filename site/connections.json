@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:52:00-05:00",
+  "updated": "2026-12-04T07:31:00-05:00",
   "scans": [
     {
       "date": "2026-10-13",
@@ -88,6 +88,10 @@
     {
       "date": "2026-12-03",
       "summary": "Two new ideas. The Dec 2 ONCD/NSA/CISA statement that AI models produced findings affecting some cryptography in use, backed by eight large tech companies, is connected to Lattice Semiconductor's CNSA 2.0 root-of-trust FPGAs, and the first NAND contract price decline in 23 months is connected to Everpure's flash-cost-squeezed margin. Examined and rejected: security-software and crypto names (first-order, moved before the open), Huang's testimony on diverted chips, Salesforce, Snowflake, Five Below, American Eagle and Blue Bird results (company-specific), Russia's refinery collapse and record diesel imports (ongoing since October), Cochilco's cut to Chile's 2026 copper output (Southern Copper and Freeport already up about 10% in five sessions), Russia's extended sulphur export ban and China's legged-robot export licences (no clean US-listed exposure), and preliminary US anti-dumping duties on air compressors. Open idea check: no kill conditions confirmed; Netskope beat and raised its outlook after the Dec 2 close, SentinelOne reports after the Dec 3 close (RPD test), and TTF stayed near EUR 84-87/MWh; RBOB, El Segundo, ammonia and Leer South tests could not be checked."
+    },
+    {
+      "date": "2026-12-04",
+      "summary": "Three new ideas. The WSJ report that OpenAI's annualized revenue stalled near $50 billion, about 20% below its internal target, is connected to Arm through SoftBank's OpenAI stake, its Arm-backed borrowing and its related-party purchases from Arm (short), and to TeraWulf, whose Anthropic leases are backstopped by Google and which fell with OpenAI-exposed infrastructure (long); Hovnanian's sharp fall in October and November orders is connected to Lennar ahead of its Dec 16 report (short). Examined and rejected: Nvidia, Oracle, AMD, CoreWeave and Cerebras (first-order or already tightly linked to OpenAI news), Anthropic itself (named in the report, with a Dec 15 lock-up), the Medicare continuous glucose monitor proposal (no clean second-order name), Hormel, Brown-Forman, Salesforce and C3.ai results, Senate chip-export riders to the defense bill (passage uncertain, heavily covered names), and AMD's warning of a double-digit 2027 PC decline. Open idea check: no kill conditions confirmed; TTF stayed near EUR 83/MWh (LXU), SentinelOne beat and raised guidance after the Dec 3 close but its incident-demand commentary could not be checked (RPD), and the Fed decision for NRDS and TREE is Dec 9."
     }
   ],
   "ideas": [
@@ -1082,6 +1086,90 @@
       "priced_in": "TrendForce's 2027 forecast has been public since Nov 19 and NAND spot prices had already fallen more than 20%, so the direction is known; P closed at $106.15 on Nov 30, up about $14 in a week but about 33% below its 52-week high of $157.57, and its Dec 1-2 closes could not be opened. Management cut product prices for its January quarter and said share gains come before near-term margin, so part of any cost relief may go to customers, and the November decline was in MLC NAND rather than the enterprise grades Everpure uses.",
       "kill": "Micron's mid-December results or TrendForce's December contract data show NAND contract prices rising again, Everpure guides gross margin lower at its next update, or P trails SPY by more than 10% over the horizon.",
       "book": "Adds to the AI-capex factor through hyperscaler storage demand; no direct overlap with holdings."
+    },
+    {
+      "id": "2026-12-04-openaistall-arm",
+      "published": "2026-12-04T07:31:00-05:00",
+      "theme": "OpenAI revenue stall",
+      "event": "The Wall Street Journal reported on Dec 3 that OpenAI ended November at about $50 billion of annualized revenue, roughly flat from two months earlier and nearly 20% below its internal fourth-quarter target, while it struggles to close a new funding round; SoftBank closed about 7% lower in Tokyo.",
+      "source": {
+        "title": "The Next Web: OpenAI's revenue stalls 20% below its internal target, WSJ reports (Dec 4, 2026)",
+        "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
+      },
+      "source2": {
+        "title": "Hunterbrook: Far From Arm's Length: How SoftBank Props Up Wall Street Darling Arm to Fund Its AI Empire (Dec 3, 2026)",
+        "url": "https://hntrbrk.com/investigations/arm"
+      },
+      "chain": [
+        "SoftBank has put about $64.6 billion into OpenAI, and a stalled OpenAI with a delayed IPO and a smaller funding round leaves SoftBank, already in what its CFO called 'defense mode', with more of its roughly $44.8 billion of holding-company debt due by September 2028 to refinance.",
+        "SoftBank's main collateral is Arm: it has borrowed about $25 billion against 769 million Arm shares, about five of every six it owns, so stress at SoftBank raises the risk of further pledging or sales.",
+        "SoftBank is also an Arm customer: per Hunterbrook's reading of the filings, sales to SoftBank-controlled companies were about 14% of Arm's revenue and 61% of its revenue growth last fiscal year, about $800 million a year, under a master contract that can be ended on 10 days' notice.",
+        "Arm (ARM) is exposed to OpenAI's stall through its parent's balance sheet and its own related-party revenue, a link the market dismissed on Dec 3 when Arm closed 3.3% higher after the short report."
+      ],
+      "ticker": "ARM",
+      "name": "Arm Holdings",
+      "side": "short",
+      "horizon": 10,
+      "conviction": 2,
+      "priced_in": "Arm closed at $179.63 on Dec 3, up 3.3% despite the Hunterbrook report, after falling about 40% from late September to Dec 2; its Dec 4 pre-market quote could not be opened, and chip stocks were 3-6% lower before the open on the OpenAI report, so part of the AI-wide move will be in the entry price. The 14% and 61% figures are Hunterbrook's calculations from Arm's filings, not company disclosures, and Hunterbrook's affiliate is short ARM. Arm says the SoftBank deals are on market terms, and outside licensing revenue grew faster in the latest quarter.",
+      "kill": "OpenAI closes a funding round at or above its original $30 billion target or reports run-rate revenue back on plan, SoftBank announces a financing that removes its 2027-2028 maturities without new Arm-share pledges, or ARM beats SPY by more than 8% over the horizon.",
+      "book": "Short on the AI-capex factor; partly hedges the owner's AI-heavy book (MSFT, META, GOOG, VRT, JBL) and has no direct overlap."
+    },
+    {
+      "id": "2026-12-04-openaistall-wulf",
+      "published": "2026-12-04T07:31:00-05:00",
+      "theme": "OpenAI revenue stall",
+      "event": "TeraWulf is preparing a roughly $5 billion five-year project bond, led by Morgan Stanley and expected to launch in the coming days, to build its Hawesville, Kentucky campus for Anthropic under 20-year leases worth about $19 billion with rent backstopped by Google; WULF fell about 4% overnight as the OpenAI revenue report hit AI-infrastructure stocks.",
+      "source": {
+        "title": "Stocktwits: WULF stock slumps 4% overnight as Anthropic partner TeraWulf reportedly looks to raise $5B in bonds (Dec 4, 2026)",
+        "url": "https://stocktwits.com/news-articles/markets/equity/wulf-stock-slumps-4-overnight-anthropic-partner-tera-wulf-reportedly-looks-to-raise-5-b-in-bonds/cN54V0CR9rg"
+      },
+      "source2": {
+        "title": "Terrain Labs: TeraWulf signs a Google backstop on Anthropic's rent ahead of project debt (Nov 2026)",
+        "url": "https://terrainlabs.substack.com/p/wulf-terawulf-inc-financing-commitment-6bw2"
+      },
+      "chain": [
+        "The WSJ report that OpenAI's revenue stalled about 20% below target sent neocloud and AI data-center stocks down 6-7% before the open, led by OpenAI counterparties such as CoreWeave.",
+        "TeraWulf's contracted AI tenants are Anthropic (401 MW at Hawesville, about $19 billion over 20 years) and Fluidstack at Lake Mariner, with Google agreeing to pay Anthropic's rent on default until Anthropic is rated investment grade; none of its disclosed leases are with OpenAI.",
+        "The same WSJ report says Anthropic has pulled ahead of OpenAI in coding and productivity tools, and a separate report says Nscale postponed its IPO and may lose a $44.6 billion Anthropic contract if it cannot finance it, which makes landlords that can fund their builds more valuable to Anthropic.",
+        "TeraWulf (WULF) is being sold with OpenAI-exposed infrastructure even though its credit sits on Anthropic and Google; a successful bond pricing in the next few days would fund the build and separate it from that group."
+      ],
+      "ticker": "WULF",
+      "name": "TeraWulf",
+      "side": "long",
+      "horizon": 10,
+      "conviction": 1,
+      "priced_in": "WULF fell about 4% overnight on the bond report and the AI selloff and is up only about 12% year to date; its exact pre-market price could not be opened. Risks: a $5 billion bond in a risk-off week may price wide or be downsized, the company must contribute about $1 billion of equity, Anthropic's own shares fell nearly 5% overnight and face a Dec 15 lock-up expiry, and any remaining bitcoin mining suffers from bitcoin's drop to about $51,000.",
+      "kill": "TeraWulf postpones or cuts the Hawesville bond below about $4 billion, Anthropic or Google changes the lease or backstop terms, or WULF trails SPY by more than 10% over the horizon.",
+      "book": "Adds to the AI-capex factor (data-center build-out, like VRT and JBL) but tied to Anthropic and Google rather than OpenAI."
+    },
+    {
+      "id": "2026-12-04-buildermargin-len",
+      "published": "2026-12-04T07:31:00-05:00",
+      "theme": "Builder margin squeeze",
+      "event": "Hovnanian reported on Dec 3 that October contracts fell 27% as mortgage rates moved above 7%, November contracts were well below last year, incentives reached about 11.5% of price, and its domestic gross margin of 13.6% missed guidance; it expects a first-quarter loss and suspended its January preferred dividend, and its shares fell about 10%.",
+      "source": {
+        "title": "Motley Fool: Hovnanian (HOV) Q4 2026 earnings call transcript (Dec 3, 2026)",
+        "url": "https://www.fool.com/earnings/call-transcripts/2026/12/03/hovnanian-hov-q4-2026-earnings-call-transcript/"
+      },
+      "source2": {
+        "title": "Lennar Reports Third Quarter 2026 Results (Sep 16, 2026)",
+        "url": "https://newsroom.lennar.com/2026-09-16-Lennar-Reports-Third-Quarter-2026-Results"
+      },
+      "chain": [
+        "Hovnanian's figures cover September through November, the same months as Lennar's fiscal fourth quarter, and show orders falling sharply once mortgage rates passed 7%, with incentives rising and margins below plan.",
+        "In September Lennar guided its fourth quarter to 19,500-20,500 new orders and a 15.5-16.0% home-sales gross margin, already with incentives around 12% and conditions it called deteriorating, before rates rose further.",
+        "Hovnanian said its East Coast markets held up better than the West Coast, Texas and Florida, while Lennar's Texas and Florida regions made up about half of its third-quarter deliveries, and the Fed is expected to raise rates again on Dec 9.",
+        "Lennar (LEN), which reports on Dec 16, fell only about 1.8% on Hovnanian's results and is the large builder most likely to show the same order and margin shortfall at a bigger scale."
+      ],
+      "ticker": "LEN",
+      "name": "Lennar",
+      "side": "short",
+      "horizon": 10,
+      "conviction": 1,
+      "priced_in": "LEN closed at $79.51 on Dec 2, down about 13% in 30 days and 24% year to date, and fell about 1.8% on Dec 3 versus about 10% for Hovnanian, so weak housing is partly priced; Lennar's strategy of holding volume with incentives may protect orders at the expense of margin. Hovnanian is much smaller and more leveraged, and its covenant problems are company-specific.",
+      "kill": "Lennar reports fourth-quarter new orders within or above its 19,500-20,500 guidance and a home-sales gross margin of at least 15.5% on Dec 16, 30-year mortgage rates fall back below 6.5% before then, or LEN beats SPY by more than 8% over the horizon.",
+      "book": "Diversifies away from the AI-capex factor; a rate-sensitive short alongside the open NRDS and TREE shorts."
     }
   ]
 }
