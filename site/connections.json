@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:31:00-05:00",
+  "updated": "2026-12-07T07:26:00-05:00",
   "scans": [
     {
       "date": "2026-10-13",
@@ -92,6 +92,10 @@
     {
       "date": "2026-12-04",
       "summary": "Three new ideas. The WSJ report that OpenAI's annualized revenue stalled near $50 billion, about 20% below its internal target, is connected to Arm through SoftBank's OpenAI stake, its Arm-backed borrowing and its related-party purchases from Arm (short), and to TeraWulf, whose Anthropic leases are backstopped by Google and which fell with OpenAI-exposed infrastructure (long); Hovnanian's sharp fall in October and November orders is connected to Lennar ahead of its Dec 16 report (short). Examined and rejected: Nvidia, Oracle, AMD, CoreWeave and Cerebras (first-order or already tightly linked to OpenAI news), Anthropic itself (named in the report, with a Dec 15 lock-up), the Medicare continuous glucose monitor proposal (no clean second-order name), Hormel, Brown-Forman, Salesforce and C3.ai results, Senate chip-export riders to the defense bill (passage uncertain, heavily covered names), and AMD's warning of a double-digit 2027 PC decline. Open idea check: no kill conditions confirmed; TTF stayed near EUR 83/MWh (LXU), SentinelOne beat and raised guidance after the Dec 3 close but its incident-demand commentary could not be checked (RPD), and the Fed decision for NRDS and TREE is Dec 9."
+    },
+    {
+      "date": "2026-12-07",
+      "summary": "One new idea. The Bloomberg report that Samsung is near a $15 billion cash purchase of Modexus (formerly Modine), about 4.8 times forward sales, is connected to AAON, whose BASX data-center sales of $397 million last quarter nearly match Modexus's $440 million but which trades under 3 times trailing sales. Examined and rejected: Swiss Re's lower 2027 target on property-reinsurance competition (softening already guided by RenaissanceRe and widely expected), Solidigm dropping its $45 billion New York NAND fab (NAND theme already open via P), the Reko Diq attack (project not yet producing), Transnet's container-terminal cyberattack and the Fujairah tanker attacks (no clean US-listed exposure), SoftBank's record CDS and Oracle's record bond yields (OpenAI theme already open via ARM and WULF), Congo's cobalt export halt and the polysilicon Section 232 tariffs (announced more than a week ago), and the Nvidia 10-Q delay (first-order). Open idea check: no kill conditions confirmed; TTF fell to about EUR 78.5/MWh on Dec 4, near the LXU limit of 75, while December Tampa ammonia settled up $50 at $690/t; OpenAI and Anthropic said the cryptography findings pose no immediate threat but moved their post-quantum migration to the first half of 2027 (LSCC test not met); Casey's results this week test the CASY idea."
     }
   ],
   "ideas": [
@@ -1170,6 +1174,34 @@
       "priced_in": "LEN closed at $79.51 on Dec 2, down about 13% in 30 days and 24% year to date, and fell about 1.8% on Dec 3 versus about 10% for Hovnanian, so weak housing is partly priced; Lennar's strategy of holding volume with incentives may protect orders at the expense of margin. Hovnanian is much smaller and more leveraged, and its covenant problems are company-specific.",
       "kill": "Lennar reports fourth-quarter new orders within or above its 19,500-20,500 guidance and a home-sales gross margin of at least 15.5% on Dec 16, 30-year mortgage rates fall back below 6.5% before then, or LEN beats SPY by more than 8% over the horizon.",
       "book": "Diversifies away from the AI-capex factor; a rate-sensitive short alongside the open NRDS and TREE shorts."
+    },
+    {
+      "id": "2026-12-07-coolingbid-aaon",
+      "published": "2026-12-07T07:26:00-05:00",
+      "theme": "Cooling takeover value",
+      "event": "Bloomberg reported on Dec 4 that Samsung Electronics is in advanced talks to buy data-center cooling maker Modexus Solutions (formerly Modine) for about $15 billion in cash, roughly twice its $7.6 billion market value at Friday's close; MOD rose about 60% after hours and more than 50% before Monday's open.",
+      "source": {
+        "title": "Stocktwits: MOD stock soars after-hours on $15B Samsung buyout report (Dec 4, 2026)",
+        "url": "https://stocktwits.com/news-articles/markets/equity/mod-stock-soars-after-hours-on-15-b-samsung-buyout-report/cN5IOIqR9sZ"
+      },
+      "source2": {
+        "title": "The AAON Group reports record third quarter 2026 results, restates first and second quarter 2026 financial statements and raises full-year outlook",
+        "url": "https://finviz.com/news/419392/the-aaon-group-reports-record-third-quarter-2026-results-restates-first-and-second-quarter-2026-financial-statements-and-raises-full-year-outlook"
+      },
+      "chain": [
+        "A $15 billion price values Modexus at about 4.8 times its fiscal 2027 sales guidance of $3.1-3.2 billion and about 31 times its $470-500 million adjusted EBITDA guidance.",
+        "Modexus's Data Centers segment sold $439.7 million in the July-September quarter; AAON's BASX-branded data-center products sold $397.2 million in the same quarter (up 218%, including $165.5 million of liquid cooling), with a $1.36 billion BASX backlog.",
+        "AAON was valued at about $6.5 billion at the Dec 4 close, under 3 times its $2.27 billion trailing sales, after falling 7.2% that day in the AI selloff and about 48% from its 52-week high.",
+        "AAON (AAON) is the closest remaining US-listed independent with data-center cooling sales of similar size, so a strategic bid at Modexus's multiple implies a large gap that a peer re-rating or takeover interest could close over several weeks."
+      ],
+      "ticker": "AAON",
+      "name": "AAON",
+      "side": "long",
+      "horizon": 20,
+      "conviction": 2,
+      "priced_in": "AAON indicated about $81.20 before Monday's open versus a $78.44 close, up about 3.5% against MOD's 50%-plus jump, so only a small part of the read-through shows; the obvious large peers (Vertiv, Schneider, Daikin) draw most attention. AAON trades at a discount partly for its own reasons: it restated first-half 2026 results over revenue recognition for software subscriptions and reported a material weakness in internal controls (no fraud found), and its gross margin guide is about 26%, while Modexus's data-center gross margin was 19.7%. No deal is signed and Samsung would not confirm the talks.",
+      "kill": "Samsung or Modexus says talks have ended, or no agreement is announced by Dec 31, 2026; AAON discloses further restatements or a cut to its 2026 outlook; or AAON trails SPY by more than 10% over the horizon.",
+      "book": "Adds to the AI-capex factor and overlaps with the VRT holding (same data-center cooling demand); not a diversifier."
     }
   ]
 }
