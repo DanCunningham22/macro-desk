@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T07:26:00-05:00",
+  "updated": "2026-12-08T07:30:00-05:00",
   "scans": [
     {
       "date": "2026-10-13",
@@ -96,6 +96,10 @@
     {
       "date": "2026-12-07",
       "summary": "One new idea. The Bloomberg report that Samsung is near a $15 billion cash purchase of Modexus (formerly Modine), about 4.8 times forward sales, is connected to AAON, whose BASX data-center sales of $397 million last quarter nearly match Modexus's $440 million but which trades under 3 times trailing sales. Examined and rejected: Swiss Re's lower 2027 target on property-reinsurance competition (softening already guided by RenaissanceRe and widely expected), Solidigm dropping its $45 billion New York NAND fab (NAND theme already open via P), the Reko Diq attack (project not yet producing), Transnet's container-terminal cyberattack and the Fujairah tanker attacks (no clean US-listed exposure), SoftBank's record CDS and Oracle's record bond yields (OpenAI theme already open via ARM and WULF), Congo's cobalt export halt and the polysilicon Section 232 tariffs (announced more than a week ago), and the Nvidia 10-Q delay (first-order). Open idea check: no kill conditions confirmed; TTF fell to about EUR 78.5/MWh on Dec 4, near the LXU limit of 75, while December Tampa ammonia settled up $50 at $690/t; OpenAI and Anthropic said the cryptography findings pose no immediate threat but moved their post-quantum migration to the first half of 2027 (LSCC test not met); Casey's results this week test the CASY idea."
+    },
+    {
+      "date": "2026-12-08",
+      "summary": "Three new ideas. The collapse in Middle East sulfur prices, with December contracts cut $165-190/t, is connected to Mosaic (MOS), whose phosphate margins were negative on $715 sulfur; Toll Brothers' 15% drop in orders and cut to 2027 deliveries is connected to Builders FirstSource (BLDR) as a short under the builder-margin theme; and November's record Class 8 truck orders are connected to the small supplier CVG (CVGI). Examined and rejected: Nvidia's delayed 10-Q and Taiwan shipment review and the Tesla-SpaceX merger collapse (first-order), the Dec 7 LNG carrier strike in Hormuz (Qatar already under force majeure; the nitrogen theme is open via LXU), Kioxia's buyback (conflicts with the open NAND idea), the EU ETS committee compromise (mixed for carbon prices), Chevron's 2027 shift to offshore spending (a week old, links generic), JPMorgan's GE Vernova downgrade, AutoZone and UNFI results (no clear read-through), and Lilly's retatrutide data (restricted category). Open idea check: kill conditions met for AMR (8.4% behind SPY) and WULF (10.5% behind SPY); Casey's reports after Tuesday's close, testing the CASY idea."
     }
   ],
   "ideas": [
@@ -1031,7 +1035,7 @@
       "side": "long",
       "horizon": 20,
       "conviction": 2,
-      "priced_in": "AMR closed at $148.12 on Dec 1, down 0.34% on the day Core announced the idling, so the market has not connected the outage to the main substitute supplier; AMR trades near its 52-week low of $133.64 (high $253.82) after met coal and miner shares fell with the November commodity selloff. Risks: met coal indices fell on weak steel demand in late November, Leer South's tons are a small share of the seaborne coking coal market, so the price effect may stay limited to US high-vol grades, and Core could restart faster than in 2025 if the combustion is contained early.",
+      "priced_in": "AMR closed at $148.12 on Dec 1, down 0.34% on the day Core announced the idling, so the market has not connected the outage to the main substitute supplier; AMR trades near its 52-week low of $133.64 (high $253.82) after met coal and miner shares fell with the November commodity selloff. Risks: met coal indices fell on weak steel demand in late November, Leer South's tons are a small share of the seaborne coking coal market, so the price effect may stay limited to US high-vol grades, and Core could restart faster than in 2025 if the combustion is contained early. Update Dec 8: Kill condition met. Scoring data through the Dec 7 close show AMR down about 11% since entry and about 8.4% behind SPY, beyond the 8% limit.",
       "kill": "Core reports Leer South's longwall back in production before Dec 31, Alpha cuts its 2027 met shipment or pricing guidance, or AMR trails SPY by more than 8% over the horizon.",
       "book": "Diversifies: a met coal producer tied to steel demand and Appalachian supply, with no AI-capex link; only a faint overlap with CAT through mining activity."
     },
@@ -1143,7 +1147,7 @@
       "side": "long",
       "horizon": 10,
       "conviction": 1,
-      "priced_in": "WULF fell about 4% overnight on the bond report and the AI selloff and is up only about 12% year to date; its exact pre-market price could not be opened. Risks: a $5 billion bond in a risk-off week may price wide or be downsized, the company must contribute about $1 billion of equity, Anthropic's own shares fell nearly 5% overnight and face a Dec 15 lock-up expiry, and any remaining bitcoin mining suffers from bitcoin's drop to about $51,000.",
+      "priced_in": "WULF fell about 4% overnight on the bond report and the AI selloff and is up only about 12% year to date; its exact pre-market price could not be opened. Risks: a $5 billion bond in a risk-off week may price wide or be downsized, the company must contribute about $1 billion of equity, Anthropic's own shares fell nearly 5% overnight and face a Dec 15 lock-up expiry, and any remaining bitcoin mining suffers from bitcoin's drop to about $51,000. Update Dec 8: Kill condition met. Scoring data through the Dec 7 close show WULF down about 12% since entry and about 10.5% behind SPY, beyond the 10% limit.",
       "kill": "TeraWulf postpones or cuts the Hawesville bond below about $4 billion, Anthropic or Google changes the lease or backstop terms, or WULF trails SPY by more than 10% over the horizon.",
       "book": "Adds to the AI-capex factor (data-center build-out, like VRT and JBL) but tied to Anthropic and Google rather than OpenAI."
     },
@@ -1202,6 +1206,90 @@
       "priced_in": "AAON indicated about $81.20 before Monday's open versus a $78.44 close, up about 3.5% against MOD's 50%-plus jump, so only a small part of the read-through shows; the obvious large peers (Vertiv, Schneider, Daikin) draw most attention. AAON trades at a discount partly for its own reasons: it restated first-half 2026 results over revenue recognition for software subscriptions and reported a material weakness in internal controls (no fraud found), and its gross margin guide is about 26%, while Modexus's data-center gross margin was 19.7%. No deal is signed and Samsung would not confirm the talks.",
       "kill": "Samsung or Modexus says talks have ended, or no agreement is announced by Dec 31, 2026; AAON discloses further restatements or a cut to its 2026 outlook; or AAON trails SPY by more than 10% over the horizon.",
       "book": "Adds to the AI-capex factor and overlaps with the VRT holding (same data-center cooling demand); not a diversifier."
+    },
+    {
+      "id": "2026-12-08-sulfur-mos",
+      "published": "2026-12-08T07:30:00-05:00",
+      "theme": "Sulfur price relief",
+      "event": "Middle East producers cut their December sulfur contract prices by $165-190/t (ADNOC $550, Kuwait Petroleum $530, QatarEnergy $570 FOB) and Middle East spot sulfur fell $120/t in a week to $460-500/t FOB as war-disrupted supply returned and buyers held back.",
+      "source": {
+        "title": "S&P Global: Sulfur prices fall $80-$199/mt over week as supply improves, buyers hold back (Dec 4, 2026)",
+        "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/120426-sulfur-prices-fall-80-199mt-over-week-as-supply-improves-buyers-hold-back"
+      },
+      "source2": {
+        "title": "The Mosaic Company third quarter 2026 results (SEC Exhibit 99.1)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001285785/000128578526000139/pressreleaseq32026-ex991.htm"
+      },
+      "chain": [
+        "Phosphate fertilizer is made with sulfuric acid, roughly 0.4 tonnes of sulfur per tonne of DAP, so sulfur is one of Mosaic's largest variable costs.",
+        "Mosaic paid an average $715 per long ton for sulfur in the third quarter, settled its fourth-quarter contract at $615, and reported a phosphate gross margin of minus $105 per tonne after curtailing output for lack of affordable sulfur.",
+        "With Gulf export prices now $460-570/t FOB, a first-quarter 2027 contract near spot plus freight would sit roughly $100 below the fourth quarter, worth about $40 per tonne of phosphate on top of the $615 step-down that has not yet reached cost of goods.",
+        "Mosaic (MOS), the largest US phosphate producer, gains through lower costs and restarts at curtailed plants such as South Fort Meade, with the earnings effect landing mainly in first-quarter 2027 guidance."
+      ],
+      "ticker": "MOS",
+      "name": "The Mosaic Company",
+      "side": "long",
+      "horizon": 20,
+      "conviction": 2,
+      "priced_in": "MOS closed at $20.81 on Dec 7, up from about $17.71 in late October after the $600 million sale of its Faustina ammonia plant to CF Industries and early signs of sulfur easing, and indicated about 0.3% lower before Tuesday's open, so part of the relief is in the price; the December contract cuts and the weekly spot collapse are about a week old and are covered mostly in fertilizer trade press. Risks: cheaper sulfur also lets Chinese and Moroccan phosphate output recover, which could pull DAP below Mosaic's $820-840/t guide; selling Faustina makes Mosaic a larger ammonia buyer while December Tampa ammonia rose $50 to $690/t; and the 0.4 ratio is an industry rule of thumb, not a Mosaic disclosure.",
+      "kill": "Mosaic's first-quarter 2027 sulfur contract settles at or above the fourth quarter's $615 per long ton, Middle East January sulfur prices rise back above $600/t FOB, Mosaic guides first-quarter phosphate margins lower, or MOS trails SPY by more than 10% over the horizon.",
+      "book": "Diversifies: fertilizer and farm-input exposure with no AI-capex link; slight overlap with the ag cycle behind CAT."
+    },
+    {
+      "id": "2026-12-08-buildermargin-bldr",
+      "published": "2026-12-08T07:30:00-05:00",
+      "theme": "Builder margin squeeze",
+      "event": "Toll Brothers reported on Dec 7 that fiscal fourth-quarter net signed contracts fell 15% to 2,217 homes ($2.11 billion), guided fiscal 2027 deliveries to 8,500-9,500 against 10,484 in 2026, and cited a meaningful slowdown in buyer demand as mortgage rates rose quickly; TOL was down about 9% before Tuesday's open.",
+      "source": {
+        "title": "Toll Brothers fourth quarter and fiscal 2026 results (SEC Exhibit 99.1)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000794170/000079417026000118/tol-10312026x8kexh991.htm"
+      },
+      "source2": {
+        "title": "Builders FirstSource third quarter 2026 results (SEC Exhibit 99.1)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001316835/000119312526436795/bldr-ex99_1.htm"
+      },
+      "chain": [
+        "Toll's 2027 delivery guide is 9-19% below 2026, its North region contracts fell to 329 from 492, and inventory write-downs tripled to $48 million, following Hovnanian's 27% drop in October contracts.",
+        "The 30-year mortgage rate is 7.21% in Freddie Mac's latest survey and the Fed is priced for a quarter-point hike on Dec 9, so builders' 2027 start plans are being cut rather than restored.",
+        "Builders FirstSource's single-family core organic sales already fell 6.2% in the third quarter, and its 2026 outlook assumed single-family starts down only mid- to high-single digits.",
+        "Builders FirstSource (BLDR), whose trusses, wall panels and framing lumber go mostly into new single-family homes, faces a second year of falling volumes that its 2027 outlook in February will have to absorb."
+      ],
+      "ticker": "BLDR",
+      "name": "Builders FirstSource",
+      "side": "short",
+      "horizon": 10,
+      "conviction": 1,
+      "priced_in": "BLDR closed at $56.88 on Dec 7, about 57% below its 52-week high of $131.50, and indicated about 0.7% lower before Tuesday's open, so a weak 2026 is largely priced; the open question is how far 2027 starts fall. Toll sells homes averaging about $1 million and its buyers rely less on mortgages than the production builders that dominate BLDR's sales, which weakens the read-through. Same theme as the open LEN short (Lennar reports Dec 16). A Fed signal of fewer hikes or a drop in mortgage rates would lift the whole group quickly.",
+      "kill": "The Freddie Mac 30-year rate falls below 6.75%, Lennar reports fourth-quarter orders within or above its 19,500-20,500 guidance on Dec 16, or BLDR beats SPY by more than 8% over the horizon.",
+      "book": "Diversifies: a rate-sensitive housing short with no AI-capex link; acts as a partial hedge if higher rates also weigh on the growth-heavy book."
+    },
+    {
+      "id": "2026-12-08-truckorders-cvgi",
+      "published": "2026-12-08T07:30:00-05:00",
+      "theme": "Truck order rebound",
+      "event": "ACT Research reported a record 57,100 North American Class 8 truck orders in November, up 192% from a year earlier, and FTR counted 50,100, 71% above the 10-year November average, with FTR saying the orders extend manufacturers' production visibility into the second quarter of 2027.",
+      "source": {
+        "title": "Transport Topics: Class 8 truck orders hit all-time high in November, ACT says (updated Dec 7, 2026)",
+        "url": "https://www.ttnews.com/articles/class-8-truck-orders-nov-2026"
+      },
+      "source2": {
+        "title": "CVG reports third quarter 2026 results (SEC Exhibit 99.1)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001290900/000162828026068918/cvgq32026earningsrelease.htm"
+      },
+      "chain": [
+        "Orders lead truck builds by one to two quarters, so a record month after a weak October points to higher first-half 2027 build rates at PACCAR, Daimler Truck, Volvo and Navistar.",
+        "Commercial Vehicle Group supplies seats, cab trim and wire harnesses to those builders; its third-quarter revenue rose 36.5% to $208.1 million, with Trim Systems up 71.9% on North American volume.",
+        "Its raised 2026 revenue guide of $755-775 million assumed ACT's forecast of only 272,442 North American Class 8 builds, up 8%, before the November surge.",
+        "CVG (CVGI), a roughly $114 million company with little analyst coverage, has more revenue leverage per truck than the OEMs and has barely moved: it closed at $3.00 on Dec 7 against $2.88 in late October."
+      ],
+      "ticker": "CVGI",
+      "name": "Commercial Vehicle Group",
+      "side": "long",
+      "horizon": 20,
+      "conviction": 1,
+      "priced_in": "The order data came out Dec 2-4 and Daimler Truck rose about 3.5% on Dec 3 when Jefferies flagged it; CVGI's close of $3.00 on Dec 7 sits in the middle of its $1.41-5.88 52-week range, and its moves since the data could not be checked day by day. Risks: FTR warns the release of deferred demand could moderate orders in coming months; part of CVG's growth comes from construction and its Zoox program; it trimmed the top of its EBITDA guide for CEO succession costs and runs a thin 13.5% gross margin; and a micro-cap can move on flows unrelated to the truck cycle.",
+      "kill": "ACT or FTR report December Class 8 orders below about 30,000 with a falling backlog, a major OEM cuts first-half 2027 build plans, CVG guides 2027 revenue below 2026, or CVGI trails SPY by more than 15% over the horizon.",
+      "book": "Diversifies: freight and truck-cycle exposure outside AI capex; mild overlap with the industrial cycle behind CAT."
     }
   ]
 }
