@@ -1,31 +1,20 @@
 {
- "updated": "2026-12-07T13:16:15.544293+00:00",
+ "updated": "2026-12-08T00:29:57.785074+00:00",
  "log": [
   "IMF/BIS: cached",
   "prices: 62 tickers",
   "wrote world.json (35 countries, 33 ETFs priced)",
   "Comtrade annual: 37/37 products have data",
-  "Comtrade call 69 failed: HTTPError: HTTP Error 400: Bad Request",
+  "Comtrade call 1 failed: HTTPError: HTTP Error 400: Bad Request",
   "Comtrade monthly 2603 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade call 70 failed: HTTPError: HTTP Error 400: Bad Request",
+  "Comtrade call 2 failed: HTTPError: HTTP Error 400: Bad Request",
   "Comtrade monthly 7403 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade call 71 failed: HTTPError: HTTP Error 400: Bad Request",
+  "Comtrade call 3 failed: HTTPError: HTTP Error 400: Bad Request",
+  "Comtrade unreachable (HTTPError: HTTP Error 400: Bad Request); skipping the rest this run. URL tried: https://comtradeapi.un.org/public/v1/preview/C/M/HS?includeDesc=true&breakdownMode=classic&partner2Code=0&customsCode=C00&motCode=0&period=202610,202609,202608,",
   "Comtrade monthly 2601 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade monthly 7601 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade monthly 283691 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade monthly 2846 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade monthly 7108 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade monthly 2709 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade monthly 2710 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade monthly 2711 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade monthly 2701 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade monthly 8542 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade monthly 8486 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade monthly 8471 failed: HTTPError: HTTP Error 400: Bad Request",
-  "Comtrade monthly 8517 failed: HTTPError: HTTP Error 400: Bad Request",
   "Comtrade monthly: 0/37 products scanned this week, 0 shifts",
   "prices: 62 tickers",
   "wrote world.json (35 countries, 33 ETFs priced)",
-  "wrote trade.json (37 products, 0 shifts; Comtrade calls 83, failed 15)"
+  "wrote trade.json (37 products, 0 shifts; Comtrade calls 3, failed 3)"
  ]
 }
