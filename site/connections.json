@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:30:00-05:00",
+  "updated": "2026-12-09T07:27:00-05:00",
   "scans": [
     {
       "date": "2026-10-13",
@@ -100,6 +100,10 @@
     {
       "date": "2026-12-08",
       "summary": "Three new ideas. The collapse in Middle East sulfur prices, with December contracts cut $165-190/t, is connected to Mosaic (MOS), whose phosphate margins were negative on $715 sulfur; Toll Brothers' 15% drop in orders and cut to 2027 deliveries is connected to Builders FirstSource (BLDR) as a short under the builder-margin theme; and November's record Class 8 truck orders are connected to the small supplier CVG (CVGI). Examined and rejected: Nvidia's delayed 10-Q and Taiwan shipment review and the Tesla-SpaceX merger collapse (first-order), the Dec 7 LNG carrier strike in Hormuz (Qatar already under force majeure; the nitrogen theme is open via LXU), Kioxia's buyback (conflicts with the open NAND idea), the EU ETS committee compromise (mixed for carbon prices), Chevron's 2027 shift to offshore spending (a week old, links generic), JPMorgan's GE Vernova downgrade, AutoZone and UNFI results (no clear read-through), and Lilly's retatrutide data (restricted category). Open idea check: kill conditions met for AMR (8.4% behind SPY) and WULF (10.5% behind SPY); Casey's reports after Tuesday's close, testing the CASY idea."
+    },
+    {
+      "date": "2026-12-09",
+      "summary": "One new idea. Thor Industries' 42.5% drop in motorized backlog and the gap between falling motorized retail (-9.2%) and rising wholesale shipments (+2.0%) are connected to Winnebago (WGO), which gets about 47% of revenue from motorhomes and reports Dec 18, as a short. Examined and rejected: the Samsung-Modexus definitive deal at $267.35 a share (confirms the open AAON idea; peers reprice at the open), the LG Energy Solution cyberattack (10 plants already restarted), AT&T's lower fourth-quarter fiber net adds (passings target and capex unchanged; cable already up about 5%), ASML's warning on the MATCH Act (Tokyo Electron and European chip stocks already down; the bill may not be attached to the NDAA), Synopsys and AeroVironment results (first-order), Melrose's takeover bid, Vietnam's completed US trade talks (terms not published), Indonesia's 2027 nickel quota cut (a week old), and Black Sea grain disruption (no new catalyst). Open idea check: no kill conditions confirmed; Casey's fiscal second-quarter fuel margin was 43.5 cents a gallon with no quarter-to-date figure disclosed, and Samsung signed a definitive agreement to buy Modexus, the event behind the AAON idea."
     }
   ],
   "ideas": [
@@ -1290,6 +1294,34 @@
       "priced_in": "The order data came out Dec 2-4 and Daimler Truck rose about 3.5% on Dec 3 when Jefferies flagged it; CVGI's close of $3.00 on Dec 7 sits in the middle of its $1.41-5.88 52-week range, and its moves since the data could not be checked day by day. Risks: FTR warns the release of deferred demand could moderate orders in coming months; part of CVG's growth comes from construction and its Zoox program; it trimmed the top of its EBITDA guide for CEO succession costs and runs a thin 13.5% gross margin; and a micro-cap can move on flows unrelated to the truck cycle.",
       "kill": "ACT or FTR report December Class 8 orders below about 30,000 with a falling backlog, a major OEM cuts first-half 2027 build plans, CVG guides 2027 revenue below 2026, or CVGI trails SPY by more than 15% over the horizon.",
       "book": "Diversifies: freight and truck-cycle exposure outside AI capex; mild overlap with the industrial cycle behind CAT."
+    },
+    {
+      "id": "2026-12-09-rvslump-wgo",
+      "published": "2026-12-09T07:27:00-05:00",
+      "theme": "RV motorized slump",
+      "event": "Thor Industries reported fiscal first-quarter sales down 11.0% to $2.13 billion, with North American motorized sales down 14.0%, motorized backlog down 42.5% from a year earlier, and management saying the retail environment weakened further during the quarter.",
+      "source": {
+        "title": "Thor Industries Q1 fiscal 2027 earnings release (SEC Exhibit 99.1, Dec 8, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000730263/000073026326000038/thoq1fy27-earningsrelease.htm"
+      },
+      "source2": {
+        "title": "Thor Industries Q1 fiscal 2027 investor presentation (SEC, Dec 8, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000730263/000073026326000038/thoq1fy27-investorpresen.htm"
+      },
+      "chain": [
+        "Thor holds about 49% of North American motorized retail, so its 42.5% drop in motorized backlog is a direct read on dealer ordering for motorhomes across the industry.",
+        "Thor's presentation shows motorized retail registrations down 9.2% in the first nine months of 2026 while industry wholesale shipments rose 2.0%, and Thor's own motorized dealer inventory rose 4.5%, so dealers hold too many motorhomes and must order fewer.",
+        "Winnebago gets about 47% of its revenue from motorhomes ($1.26 billion of $2.66 billion in fiscal 2026), and Thor gained motorized share (48.0% to 49.4%), largely at rivals' expense.",
+        "Winnebago (WGO) reports its fiscal first quarter (September-November) on Dec 18, against a guide of roughly flat fiscal 2027 revenue that does not yet reflect the motorized order collapse Thor disclosed."
+      ],
+      "ticker": "WGO",
+      "name": "Winnebago Industries",
+      "side": "short",
+      "horizon": 10,
+      "conviction": 1,
+      "priced_in": "Thor fell about 7-10% on Dec 8 while WGO fell 3.9% to $28.82, so the market marked Winnebago down by less than half as much and mainly on general RV sentiment rather than the motorized backlog figure. Risks: Thor's North American towable backlog rose 20.1% and its towable dealer inventory fell 10.5%, and Winnebago's Grand Design towables (about 39% of revenue) could benefit from that turn; Winnebago's own motorhome dealer inventory was down 4.7% at the end of August; its guide already assumed calendar 2027 wholesale of only 265,000-295,000 units; and short interest in RV stocks could fuel a squeeze if the Dec 18 report is merely in line.",
+      "kill": "Winnebago reports fiscal first-quarter motorhome revenue down less than 5% year on year and reaffirms or raises its fiscal 2027 revenue guide of $2.65-2.80 billion on Dec 18, Thor or RVIA data show motorized retail registrations turning positive, or WGO beats SPY by more than 10% over the horizon.",
+      "book": "Diversifies: consumer-discretionary RV cycle with no AI-capex link; a short adds a small hedge against rate-sensitive consumer exposure."
     }
   ]
 }
