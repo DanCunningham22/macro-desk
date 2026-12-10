@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:43Z",
+ "updated": "2026-12-10T12:46Z",
  "log": [
   "FRED DGS10 failed: TimeoutError: The read operation timed out",
   "FRED keyless endpoint unreachable; using primary-source fallbacks",
