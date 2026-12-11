@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:38:00-05:00",
+  "updated": "2026-12-11T07:40:00-05:00",
   "scans": [
     {
       "date": "2026-10-13",
@@ -108,6 +108,10 @@
     {
       "date": "2026-12-10",
       "summary": "No new ideas; no candidate passed the bar for a verified, unpriced second-order link. Examined and rejected: Nscale's pause of its West Virginia campus for Anthropic (Caterpillar's 2 GW genset order is small relative to its sales and neocloud stocks already fell after hours), Ciena's raised fiscal 2027 guide of $8.6 billion (optical suppliers trade with Ciena at the open and the supply link is undisclosed), the Advent-Bain proposal for Melrose (a valuation comparison, not an operating link to US aerospace suppliers), the 20% weekly drop in NAND wafer spot prices (the NAND theme is already open via P, and PC makers buy DRAM on rising contract prices), Adobe's flat Creativity guide (first-order), the Panamax index at a 4.5-year high (a trend, not a new catalyst), Samsung's reported exit from SiC and GaN (sign ambiguous given cheap Chinese SiC wafers), and the Fed's hike to 4.00-4.25% (housing shorts already open via LEN and BLDR). Open idea check: no kill conditions confirmed; VERA trails SPY by about 12% but its test is against XBI, which could not be checked, and the 30-year mortgage rate near 7.4% keeps the LEN and BLDR shorts live."
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "Two new ideas under one theme. Eisenkot's ouster of Netanyahu and the House vote to curb the Iran war cut Brent 5% to its lowest since August; the connection is to LPG shipping and US propane, where the Hormuz closure had pushed VLGC rates to records and US wholesale propane up about 70%: a short in Dorian LPG (LPG) and a long in Suburban Propane (SPH). Examined and rejected: RH's guide cut on a housing step-down (Arhaus already fell about 10% on Dec 10 and about 30% in a month), Korea's record early-December chip exports (a read-through to Micron that traders draw at once, with results due Dec 17), Birkenstock's soft US holiday start (brand-specific clog inventory), the Altonorte smelter death (one acid plant suspended), the NGPL Texas compressor outage, and Transnet's port cyberattack (85% of capacity back). Open idea check: no kill conditions confirmed; the El Segundo restart status for PBF could not be verified."
     }
   ],
   "ideas": [
@@ -1326,6 +1330,62 @@
       "priced_in": "Thor fell about 7-10% on Dec 8 while WGO fell 3.9% to $28.82, so the market marked Winnebago down by less than half as much and mainly on general RV sentiment rather than the motorized backlog figure. Risks: Thor's North American towable backlog rose 20.1% and its towable dealer inventory fell 10.5%, and Winnebago's Grand Design towables (about 39% of revenue) could benefit from that turn; Winnebago's own motorhome dealer inventory was down 4.7% at the end of August; its guide already assumed calendar 2027 wholesale of only 265,000-295,000 units; and short interest in RV stocks could fuel a squeeze if the Dec 18 report is merely in line.",
       "kill": "Winnebago reports fiscal first-quarter motorhome revenue down less than 5% year on year and reaffirms or raises its fiscal 2027 revenue guide of $2.65-2.80 billion on Dec 18, Thor or RVIA data show motorized retail registrations turning positive, or WGO beats SPY by more than 10% over the horizon.",
       "book": "Diversifies: consumer-discretionary RV cycle with no AI-capex link; a short adds a small hedge against rate-sensitive consumer exposure."
+    },
+    {
+      "id": "2026-12-11-hormuzlpg-lpg",
+      "published": "2026-12-11T07:40:00-05:00",
+      "theme": "Hormuz de-escalation",
+      "event": "Gadi Eisenkot ousted Benjamin Netanyahu as Israel's prime minister on Dec 10 and the US House narrowly backed a resolution to stop the war on Iran without congressional authorization; Brent fell 5.1% to $85.63 by 1030 GMT on Dec 11, its lowest since August, as analysts cut the odds of a renewed Israeli strike on Iran.",
+      "source": {
+        "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster (Business Recorder/Reuters, Dec 11, 2026)",
+        "url": "https://www.brecorder.com/news/40453137/oil-falls-5-after-us-house-vote-to-curb-iran-war-netanyahu-ouster"
+      },
+      "source2": {
+        "title": "Intermodal: VLGC earnings surge as Middle East LPG supply remains disrupted (SAFETY4SEA, Nov 18, 2026)",
+        "url": "https://safety4sea.com/intermodal-vlgc-earnings-surge-as-middle-east-lpg-supply-remains-disrupted/"
+      },
+      "chain": [
+        "With Middle East LPG exports below half of pre-war levels, Asian buyers have relied on long-haul US cargoes, pushing VLGC earnings to records: the Baltic Houston-Chiba route paid about $190,700 a day and Ras Tanura-Chiba about $248,300 a day in the week to Dec 4.",
+        "Intermodal says a Hormuz resolution would shorten voyages and cut tonne-mile demand, and Hormuz oil clearance has already recovered to 10.71 million b/d (about three-fifths of pre-war, Kpler) as the war risk recedes.",
+        "Dorian LPG has about 73% spot exposure, earned $96,990 a day in the September quarter, and its management said rates could fall 'very fast' if the Strait reopens, with an orderbook of 36.4% of the fleet still to deliver.",
+        "Dorian LPG (LPG) is the purest US-listed VLGC owner, so a lower probability of renewed Israel-Iran strikes feeds directly into its freight rates over the coming weeks, a link the oil market prices first."
+      ],
+      "ticker": "LPG",
+      "name": "Dorian LPG",
+      "side": "short",
+      "horizon": 20,
+      "conviction": 2,
+      "priced_in": "LPG closed at $50.95 on Dec 10, down only 0.97% while SPY fell 2.9%, up about 110% over a year and about 13% below its Sept 17 high of $58.31, so the stock still reflects war-level freight. The oil move happened overnight and the tanker link is the first one traders draw, but VLGC fixtures reset over weeks rather than at the open. Its Dec 11 pre-market quote could not be opened. Risks: Iran's IRGC said two more tankers hit mines in Hormuz, Eisenkot leads a fragile minority government, rising Panama Canal auction prices support US-Asia rates, and Dorian holds net cash and pays irregular dividends that can attract buyers on dips.",
+      "kill": "The Baltic Houston-Chiba VLGC rate (BLPG3) holds above about $190,000 a day through Dec 31, Kpler shows Hormuz oil clearance falling back below 8 million b/d after new attacks, or LPG beats SPY by more than 10% over the horizon.",
+      "book": "Diversifies: energy shipping with no AI-capex link; a short also hedges against a fast end to the Gulf conflict hurting war-premium assets."
+    },
+    {
+      "id": "2026-12-11-hormuzlpg-sph",
+      "published": "2026-12-11T07:40:00-05:00",
+      "theme": "Hormuz de-escalation",
+      "event": "Gadi Eisenkot ousted Benjamin Netanyahu as Israel's prime minister on Dec 10 and the US House narrowly backed a resolution to stop the war on Iran without congressional authorization; Brent fell 5.1% to $85.63 by 1030 GMT on Dec 11, its lowest since August, as analysts cut the odds of a renewed Israeli strike on Iran.",
+      "source": {
+        "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster (Business Recorder/Reuters, Dec 11, 2026)",
+        "url": "https://www.brecorder.com/news/40453137/oil-falls-5-after-us-house-vote-to-curb-iran-war-netanyahu-ouster"
+      },
+      "source2": {
+        "title": "Suburban Propane Q4 2026 earnings call transcript (Mitrade, Nov 13, 2026)",
+        "url": "https://www.mitrade.com/insights/news/live-news/article-8-2251414-20261113"
+      },
+      "chain": [
+        "The Hormuz closure pushed Asian importers toward US LPG, with US propane exports above 2 million b/d and US Gulf Coast propane at $1.09 a gallon on Oct 22, among the highest since 2022 (S&P Global).",
+        "Suburban Propane's management said wholesale propane rose from about $0.70 a gallon in September to over $1.30 in early November and about $1.05 later, roughly 70% above a year earlier, and attributed the spike to export demand and Middle East supply constraints.",
+        "A credible path to Hormuz normalization returns Gulf LPG to Asia and reduces the export pull on US supply, while US inventories were already 4% above the historical average with the surplus on the Gulf Coast; the 5% fall in crude also pulls propane lower, since it trades near 46% of crude.",
+        "Suburban Propane (SPH) sells about 1.7 times wholesale at retail ($2.81 versus $1.09 a gallon in early December, EIA), so falling wholesale cost during the December-March heating season widens unit margins and eases customer conservation."
+      ],
+      "ticker": "SPH",
+      "name": "Suburban Propane Partners",
+      "side": "long",
+      "horizon": 20,
+      "conviction": 1,
+      "priced_in": "SPH closed at $16.99 on Dec 10, near its 52-week low of $16.25 and about 3% below its Nov 11 level, so the market has priced the high-cost winter rather than its reversal. Retail propane distributors are rarely discussed in oil-geopolitics coverage, and the margin benefit shows up only in the February report. Risks: weather drives volumes more than cost, and a warm December would cut gallons; Suburban gave no margin sensitivity; leverage is 4.1 times; and an end to the de-escalation trade would send wholesale propane back up. SPH is a partnership that issues K-1 tax forms.",
+      "kill": "The EIA weekly US wholesale propane price rises above $1.20 a gallon before Jan 15, new attacks push Hormuz oil clearance below 8 million b/d, or SPH trails SPY by more than 8% over the horizon.",
+      "book": "Diversifies: a small-cap energy distributor with no AI-capex link and an 8% distribution yield; it benefits from lower energy prices rather than from data-center demand."
     }
   ]
 }
