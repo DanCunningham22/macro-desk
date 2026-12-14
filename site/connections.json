@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T07:40:00-05:00",
+  "updated": "2026-12-14T07:33:00-05:00",
   "scans": [
     {
       "date": "2026-10-13",
@@ -112,6 +112,10 @@
     {
       "date": "2026-12-11",
       "summary": "Two new ideas under one theme. Eisenkot's ouster of Netanyahu and the House vote to curb the Iran war cut Brent 5% to its lowest since August; the connection is to LPG shipping and US propane, where the Hormuz closure had pushed VLGC rates to records and US wholesale propane up about 70%: a short in Dorian LPG (LPG) and a long in Suburban Propane (SPH). Examined and rejected: RH's guide cut on a housing step-down (Arhaus already fell about 10% on Dec 10 and about 30% in a month), Korea's record early-December chip exports (a read-through to Micron that traders draw at once, with results due Dec 17), Birkenstock's soft US holiday start (brand-specific clog inventory), the Altonorte smelter death (one acid plant suspended), the NGPL Texas compressor outage, and Transnet's port cyberattack (85% of capacity back). Open idea check: no kill conditions confirmed; the El Segundo restart status for PBF could not be verified."
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "One new idea. Commerce's Section 232 probe of imported batteries, cells, storage systems and inverters, disclosed after Friday's close, is connected to SolarEdge (SEDG), which makes most of its inverters and batteries in the US while coverage focuses on Fluence, Enphase and Tesla. Examined and rejected: a Fluence or Enphase short on the same probe (both named in weekend coverage), Baker Hughes' $3.5 billion sale of its subsea pressure business to Expro (about 7 times EBITDA, no premium read-through to peers), Legend Biotech's in vivo CAR-T data (the threat to autologous CAR-T suppliers is years out), the reported AstraZeneca bid for Rhythm (first-order), Houthi claims of strikes on Saudi Arabia's East-West pipeline and Jeddah port (unconfirmed by Riyadh), Iran's claim of new tanker mine strikes (denied by CENTCOM), the Canada-India trade deal (no US-listed exposure), the Pueblo seamless pipe mill closure (capacity not disclosed), and ERCOT's large-load audit (a week old). Open idea check: kill conditions met for MUSA (down about 8% from entry) and CVGI (about 15.5% behind SPY); Trump's Dec 13 remark that the US 'may go offensive' against Iran is a risk to the Hormuz de-escalation ideas (LPG, SPH), whose kill conditions have not been confirmed."
     }
   ],
   "ideas": [
@@ -627,7 +631,7 @@
       "side": "long",
       "horizon": 20,
       "conviction": 1,
-      "priced_in": "MUSA was about $510 on Nov 10, up 26% in 2026, so part of the fuel-margin tailwind from the September-October decline may already be in the price; the leg from last week's 16% crude drop is newer. Consumer staples was the only S&P sector to rise on Nov 16 (+0.34%). MUSA's pre-market quote could not be opened during the scan (quote pages were blocked), so its Nov 16 move is unknown. Risk: a quick oil rebound on Hormuz or Gulf attacks would compress retail margins.",
+      "priced_in": "MUSA was about $510 on Nov 10, up 26% in 2026, so part of the fuel-margin tailwind from the September-October decline may already be in the price; the leg from last week's 16% crude drop is newer. Consumer staples was the only S&P sector to rise on Nov 16 (+0.34%). MUSA's pre-market quote could not be opened during the scan (quote pages were blocked), so its Nov 16 move is unknown. Risk: a quick oil rebound on Hormuz or Gulf attacks would compress retail margins. Update Dec 14: Kill condition met. Scoring data through the Dec 11 close show MUSA down about 8.1% since entry, beyond the 8% limit.",
       "kill": "RBOB gasoline futures rebound more than 15% from their Nov 16 settle, retail prices catch down so the retail-minus-spot gap returns to its September level (about 94 cents), or MUSA closes more than 8% below its entry.",
       "book": "Diversifies the AI-capex factor (fuel retail benefits from cheaper oil and tends to trade defensively); modest overlap with WMT, since most Murphy USA stations sit near Walmart stores."
     },
@@ -1299,7 +1303,7 @@
       "side": "long",
       "horizon": 20,
       "conviction": 1,
-      "priced_in": "The order data came out Dec 2-4 and Daimler Truck rose about 3.5% on Dec 3 when Jefferies flagged it; CVGI's close of $3.00 on Dec 7 sits in the middle of its $1.41-5.88 52-week range, and its moves since the data could not be checked day by day. Risks: FTR warns the release of deferred demand could moderate orders in coming months; part of CVG's growth comes from construction and its Zoox program; it trimmed the top of its EBITDA guide for CEO succession costs and runs a thin 13.5% gross margin; and a micro-cap can move on flows unrelated to the truck cycle.",
+      "priced_in": "The order data came out Dec 2-4 and Daimler Truck rose about 3.5% on Dec 3 when Jefferies flagged it; CVGI's close of $3.00 on Dec 7 sits in the middle of its $1.41-5.88 52-week range, and its moves since the data could not be checked day by day. Risks: FTR warns the release of deferred demand could moderate orders in coming months; part of CVG's growth comes from construction and its Zoox program; it trimmed the top of its EBITDA guide for CEO succession costs and runs a thin 13.5% gross margin; and a micro-cap can move on flows unrelated to the truck cycle. Update Dec 14: Kill condition met. Scoring data through the Dec 11 close show CVGI down about 17.9% since entry and about 15.5% behind SPY, beyond the 15% limit.",
       "kill": "ACT or FTR report December Class 8 orders below about 30,000 with a falling backlog, a major OEM cuts first-half 2027 build plans, CVG guides 2027 revenue below 2026, or CVGI trails SPY by more than 15% over the horizon.",
       "book": "Diversifies: freight and truck-cycle exposure outside AI capex; mild overlap with the industrial cycle behind CAT."
     },
@@ -1386,6 +1390,34 @@
       "priced_in": "SPH closed at $16.99 on Dec 10, near its 52-week low of $16.25 and about 3% below its Nov 11 level, so the market has priced the high-cost winter rather than its reversal. Retail propane distributors are rarely discussed in oil-geopolitics coverage, and the margin benefit shows up only in the February report. Risks: weather drives volumes more than cost, and a warm December would cut gallons; Suburban gave no margin sensitivity; leverage is 4.1 times; and an end to the de-escalation trade would send wholesale propane back up. SPH is a partnership that issues K-1 tax forms.",
       "kill": "The EIA weekly US wholesale propane price rises above $1.20 a gallon before Jan 15, new attacks push Hormuz oil clearance below 8 million b/d, or SPH trails SPY by more than 8% over the horizon.",
       "book": "Diversifies: a small-cap energy distributor with no AI-capex link and an 8% distribution yield; it benefits from lower energy prices rather than from data-center demand."
+    },
+    {
+      "id": "2026-12-14-batteryprobe-sedg",
+      "published": "2026-12-14T07:33:00-05:00",
+      "theme": "Battery import probe",
+      "event": "The Commerce Department disclosed after the Dec 11 close a Section 232 national-security investigation, opened Nov 3, into imported batteries and their cells, anodes, cathodes and electrolytes, battery energy storage systems, and the inverters, power conversion systems and battery management systems that connect them; the notice is due in the Federal Register on Dec 16 with comments due about Jan 6, 2027.",
+      "source": {
+        "title": "US: Commerce Launches Section 232 National Security Investigation of Batteries, Energy Storage Systems and Inverters (Baker McKenzie Global Import Blog, Dec 14, 2026)",
+        "url": "https://globalimportblog.bakermckenzie.com/2026/12/14/us-commerce-launches-section-232-national-security-investigation-of-batteries-energy-storage-systems-and-inverters-comments-due-january-6-2027/"
+      },
+      "source2": {
+        "title": "SolarEdge Technologies Form 10-Q for the quarter ended Sept 30, 2026 (SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001419612/000117891326005036/zk2636287.htm"
+      },
+      "chain": [
+        "The probe covers both halves of a home solar-plus-storage system, the battery and the inverter, and a 232 finding can lead to tariffs or quotas on imports.",
+        "Residential rival Enphase says in its latest 10-Q that its LFP storage cells come solely from two vendors in China (it shipped 129.9 MWh of batteries in Q3), and coverage of the probe has focused on Fluence, Enphase and Tesla.",
+        "SolarEdge says it makes the vast majority of its products in the US: inverters in Texas, optimizers and inverters in Florida, and batteries in Utah; batteries were $121.7 million, or 37%, of its Q3 revenue of $326.1 million, and the US was 45% of revenue.",
+        "A probe that raises the cost of imported batteries and inverters favors US-assembled supply, so SolarEdge (SEDG) is the less-discussed relative winner in US residential storage."
+      ],
+      "ticker": "SEDG",
+      "name": "SolarEdge Technologies",
+      "side": "long",
+      "horizon": 20,
+      "conviction": 1,
+      "priced_in": "The notice came out after the Dec 11 close, so Dec 14 is the first session to trade on it. Coverage over the weekend (Yahoo Finance, 24/7 Wall St., Korea Herald) named Fluence, Enphase, Tesla and Korean cell makers, not SolarEdge. SEDG's current quote could not be opened (quote pages served October data), so any pre-open move is unknown. Risks: SolarEdge does not disclose where its battery cells come from (its Utah-assembled home battery uses NMC cells, so imported cells could still be covered); Commerce's report is due around July 2027, so any tariff is months away; 55% of revenue is outside the US; and US residential demand is soft after the 25D tax credit expired.",
+      "kill": "SolarEdge discloses that its battery cells come mainly from China, the Dec 16 Federal Register notice excludes residential batteries and inverters from scope, or SEDG trails SPY by more than 12% over the horizon.",
+      "book": "Diversifies: a residential solar and storage name with no AI-capex link; Jabil and Tesla in the book are only indirectly related (Tesla's energy unit is a storage competitor)."
     }
   ]
 }
