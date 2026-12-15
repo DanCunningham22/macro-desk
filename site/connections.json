@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:33:00-05:00",
+  "updated": "2026-12-15T07:20:51-05:00",
   "scans": [
     {
       "date": "2026-10-13",
@@ -116,6 +116,10 @@
     {
       "date": "2026-12-14",
       "summary": "One new idea. Commerce's Section 232 probe of imported batteries, cells, storage systems and inverters, disclosed after Friday's close, is connected to SolarEdge (SEDG), which makes most of its inverters and batteries in the US while coverage focuses on Fluence, Enphase and Tesla. Examined and rejected: a Fluence or Enphase short on the same probe (both named in weekend coverage), Baker Hughes' $3.5 billion sale of its subsea pressure business to Expro (about 7 times EBITDA, no premium read-through to peers), Legend Biotech's in vivo CAR-T data (the threat to autologous CAR-T suppliers is years out), the reported AstraZeneca bid for Rhythm (first-order), Houthi claims of strikes on Saudi Arabia's East-West pipeline and Jeddah port (unconfirmed by Riyadh), Iran's claim of new tanker mine strikes (denied by CENTCOM), the Canada-India trade deal (no US-listed exposure), the Pueblo seamless pipe mill closure (capacity not disclosed), and ERCOT's large-load audit (a week old). Open idea check: kill conditions met for MUSA (down about 8% from entry) and CVGI (about 15.5% behind SPY); Trump's Dec 13 remark that the US 'may go offensive' against Iran is a risk to the Hormuz de-escalation ideas (LPG, SPH), whose kill conditions have not been confirmed."
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Two new ideas, both shorts in small suppliers that barely moved on Dec 14. The failed GE9X seal fix, which threatens 777X timing, is connected to Park Aerospace (PKE), sole supplier of fan-case composite material for that engine, and Stellantis's plan to idle nine North American plants is connected to Strattec (STRT), which gets about 14% of sales from Stellantis. Examined and rejected: AerCap on the 777X delay (777 passenger jets are only about 2% of its book value), Akamai on Cloudflare's $8.6 billion CPU deal (a direct peer, with the customer unnamed), Boston Scientific on the milvexian stroke failure (the atrial fibrillation trial is still running), the Serbian TNT plant blast (no clean US-listed exposure), the new US licence rule on backside-power chip software (Synopsys already named in coverage), PG&E and Edison after the Eaton fire ruling (already up 4-6%), Rio Tinto's borates stake sale, Britoil's bid for Seacor Marine, the Vietnam and India trade deals, and Cooper-Standard on the Stellantis cuts (customer share could not be verified). Open idea check: no new kill conditions confirmed; crude flows through Hormuz averaged about 10.5 million b/d so far in December, above the 8 million b/d limit for LPG and SPH, although one second-hand report of preliminary Kpler data put flows at 37% of pre-war levels after new tanker attacks. Lennar reports Dec 16 (LEN, BLDR), Micron on Dec 17 (P) and Winnebago on Dec 18 (WGO)."
     }
   ],
   "ideas": [
@@ -1418,6 +1422,62 @@
       "priced_in": "The notice came out after the Dec 11 close, so Dec 14 is the first session to trade on it. Coverage over the weekend (Yahoo Finance, 24/7 Wall St., Korea Herald) named Fluence, Enphase, Tesla and Korean cell makers, not SolarEdge. SEDG's current quote could not be opened (quote pages served October data), so any pre-open move is unknown. Risks: SolarEdge does not disclose where its battery cells come from (its Utah-assembled home battery uses NMC cells, so imported cells could still be covered); Commerce's report is due around July 2027, so any tariff is months away; 55% of revenue is outside the US; and US residential demand is soft after the 25D tax credit expired.",
       "kill": "SolarEdge discloses that its battery cells come mainly from China, the Dec 16 Federal Register notice excludes residential batteries and inverters from scope, or SEDG trails SPY by more than 12% over the horizon.",
       "book": "Diversifies: a residential solar and storage name with no AI-capex link; Jabil and Tesla in the book are only indirectly related (Tesla's energy unit is a storage competitor)."
+    },
+    {
+      "id": "2026-12-15-777xdelay-pke",
+      "published": "2026-12-15T07:20:51-05:00",
+      "theme": "777X engine delay",
+      "event": "GE Aerospace said on Dec 13 that its planned durability fix for the GE9X engine's mid-seal did not meet its standards in testing and that it is switching to a different design; extended-range (ETOPS) certification testing of the Boeing 777-9 is on hold until the FAA approves the improved engine standard, putting mid-2027 first deliveries at risk.",
+      "source": {
+        "title": "Boeing 777X Could Face Further Delay As GE Pursues Alternate GE9X Fix (Aviation Week)",
+        "url": "https://aviationweek.com/air-transport/aircraft-propulsion/boeing-777x-could-face-further-delay-ge-pursues-alternate-ge9x"
+      },
+      "source2": {
+        "title": "Park Aerospace FY2027 Q1 Investor Conference Call presentation, July 20, 2026 (GE program revenue outlook)",
+        "url": "https://parkaerospace.com/wp-content/uploads/2026/07/Park-Aerospace-Corp_FY27-Q1-Conf-Call_072026_FINAL.pdf"
+      },
+      "chain": [
+        "JPMorgan wrote that the new seal needs a forging whose fabrication has not started and that the change may affect early 777-9 deliveries, which pushes back the ramp in GE9X engine output.",
+        "Park Aerospace is the exclusive supplier of the automated-fiber-placement composite materials in the GE9X fan case, and GE engine programs were $8.3 million, or 40%, of its $20.8 million in sales last quarter.",
+        "Park's own July outlook puts the GE9X at $10.4 million of $61.8 million in annual GE-program revenue once programs are ramped (17%), against about $29 million of total GE sales in fiscal 2026, and it assumed certification by mid-2027.",
+        "A later 777X ramp delays a visible part of that promised growth just before the next quarterly update, estimated for about Jan 12, so Park Aerospace (PKE) is the small, less-discussed supplier exposed to the setback."
+      ],
+      "ticker": "PKE",
+      "name": "Park Aerospace",
+      "side": "short",
+      "horizon": 20,
+      "conviction": 2,
+      "priced_in": "Boeing fell about 5% and GE about 1.7% on Dec 14, while PKE slipped only 0.3% to $25.17, and none of the coverage opened named Park. The stock does react to this revenue line: it fell from $29.66 to $26.38 after the October report cut the fiscal 2027 GE-program forecast to $32-35 million from $34-38 million. Risks: current GE9X sales are not disclosed and are probably small, so the delay affects the 2027-2028 ramp more than near-term results; missile materials for PAC-3 are growing quickly and drive much of the stock; Park has about $115 million in cash and no debt; and PKE is already about 37% below its 52-week high.",
+      "kill": "The FAA clears ETOPS testing on the current or revised GE9X standard before Jan 13, Boeing reaffirms mid-2027 first delivery with a certified engine fix, Park holds or raises its $32-35 million fiscal 2027 GE-program forecast and its 777X timing at its January report, or PKE beats SPY by more than 10% over the horizon.",
+      "book": "Not AI-capex; a commercial-aerospace short that diversifies the book."
+    },
+    {
+      "id": "2026-12-15-stellantiscuts-strt",
+      "published": "2026-12-15T07:20:51-05:00",
+      "theme": "Stellantis plant cuts",
+      "event": "Stellantis said on Dec 14 that it will idle nine North American assembly plants for one to eight weeks each in the first quarter of 2027 to reduce inventories, with Windsor (Chrysler Pacifica, Dodge Charger) down eight weeks, Detroit Mack (Jeep Grand Cherokee) and Toluca (Jeep Compass, Cherokee) six, and Toledo North (Jeep Wrangler) five.",
+      "source": {
+        "title": "Stellantis to temporarily idle several North American plants in early 2027 (CBS Detroit)",
+        "url": "https://www.cbsnews.com/detroit/news/stellantis-temporarily-idle-north-american-plants-early-2027/"
+      },
+      "source2": {
+        "title": "Strattec Security Form 10-Q for the quarter ended Sept 27, 2026 (SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000933034/000119312526441692/strt-20260927.htm"
+      },
+      "chain": [
+        "AutoForecast Solutions estimates about 80,000 vehicles will be lost, equal to roughly 22% of the 357,000 Stellantis shipped in North America in the third quarter.",
+        "Suppliers lose those sales outright while the plants are down, and the longest stoppages fall on minivans and Jeeps rather than Ram pickups.",
+        "Strattec makes locks, latches, door handles and power sliding doors; Stellantis was 14% of its sales last quarter ($20.5 million of $147.2 million) and 16% in fiscal 2026, and its 10-K lists the Pacifica, Grand Cherokee, Wrangler, Compass and Cherokee among its key platforms.",
+        "A 22% cut would remove about $4.5 million of quarterly sales (roughly 3%) at a company already guiding gross margin down to 15-16% on lower volume, so Strattec Security (STRT) faces estimate cuts that its price did not reflect on the day."
+      ],
+      "ticker": "STRT",
+      "name": "Strattec Security",
+      "side": "short",
+      "horizon": 20,
+      "conviction": 1,
+      "priced_in": "Stellantis shares fell about 8% on Dec 14 while STRT rose 0.3% to $59.40, and no coverage opened during the scan named it. Part of the weakness is already expected: management assumed Detroit Three production would fall nearly 6% this fiscal year, and STRT is about 36% below its 52-week high of $93 and near its low of $57.01. Risks: cash of about $112 million is close to half of its $239 million market value and supports buybacks; content per Stellantis model is not disclosed, so the 22% figure is a simple proportion; thin trading can exaggerate moves; and the hit lands in the March quarter, after the horizon ends.",
+      "kill": "Stellantis cancels or shortens the January downtime, Strattec raises its fiscal 2027 margin guidance or announces a large buyback or a takeover approach, or STRT beats SPY by more than 8% over the horizon.",
+      "book": "Not AI-capex; a US auto-production short that diversifies the book."
     }
   ]
 }
