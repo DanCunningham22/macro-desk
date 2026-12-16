@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T05:02:21.371065+00:00",
+ "updated": "2026-12-16T09:39:00.790565+00:00",
  "log": [
   "IMF/BIS: cached",
   "prices: 62 tickers",
   "wrote world.json (35 countries, 33 ETFs priced)",
   "Comtrade annual: 37/37 products have data",
-  "Comtrade call 1 failed: TimeoutError: The read operation timed out",
-  "Comtrade monthly 2603 failed: TimeoutError: The read operation timed out",
+  "Comtrade call 1 failed: HTTPError: HTTP Error 400: Bad Request",
+  "Comtrade monthly 2603 failed: HTTPError: HTTP Error 400: Bad Request",
   "Comtrade call 2 failed: HTTPError: HTTP Error 400: Bad Request",
   "Comtrade monthly 7403 failed: HTTPError: HTTP Error 400: Bad Request",
   "Comtrade call 3 failed: HTTPError: HTTP Error 400: Bad Request",
