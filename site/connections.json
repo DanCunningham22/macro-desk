@@ -1,10 +1,6 @@
 {
-  "updated": "2026-12-15T07:20:51-05:00",
+  "updated": "2026-12-16T07:31:27-05:00",
   "scans": [
-    {
-      "date": "2026-10-13",
-      "summary": "Three themes. The global diesel shortage is far bigger than the Russian diesel deal that knocked energy lower. Chile's copper problems are spreading, and producers outside Chile get the price without the outages. Memory stocks sold off together on China's CXMT, but a strike at Micron's Taiwan fabs would help Samsung and SK Hynix, not hurt them."
-    },
     {
       "date": "2026-10-14",
       "summary": "Two themes. UnitedHealth says commercial medical cost trend is running above 11% and will persist into 2027; that is revenue for hospitals and a cost for employers that carry their workers' health risk through UnitedHealthcare, such as Insperity. Givaudan's fine fragrance sales grew about 31% in Q3, a supplier signal that perfume brands have not yet traded on."
@@ -120,6 +116,10 @@
     {
       "date": "2026-12-15",
       "summary": "Two new ideas, both shorts in small suppliers that barely moved on Dec 14. The failed GE9X seal fix, which threatens 777X timing, is connected to Park Aerospace (PKE), sole supplier of fan-case composite material for that engine, and Stellantis's plan to idle nine North American plants is connected to Strattec (STRT), which gets about 14% of sales from Stellantis. Examined and rejected: AerCap on the 777X delay (777 passenger jets are only about 2% of its book value), Akamai on Cloudflare's $8.6 billion CPU deal (a direct peer, with the customer unnamed), Boston Scientific on the milvexian stroke failure (the atrial fibrillation trial is still running), the Serbian TNT plant blast (no clean US-listed exposure), the new US licence rule on backside-power chip software (Synopsys already named in coverage), PG&E and Edison after the Eaton fire ruling (already up 4-6%), Rio Tinto's borates stake sale, Britoil's bid for Seacor Marine, the Vietnam and India trade deals, and Cooper-Standard on the Stellantis cuts (customer share could not be verified). Open idea check: no new kill conditions confirmed; crude flows through Hormuz averaged about 10.5 million b/d so far in December, above the 8 million b/d limit for LPG and SPH, although one second-hand report of preliminary Kpler data put flows at 37% of pre-war levels after new tanker attacks. Lennar reports Dec 16 (LEN, BLDR), Micron on Dec 17 (P) and Winnebago on Dec 18 (WGO)."
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "One new idea. Rio Tinto's forecast of an 85% drop in Kennecott molybdenum output in 2027 is connected to Centerra Gold (CGAU), whose Idaho molybdenum mine restarts in mid-2027 with nearly the same annual volume. Examined and rejected: an Applied Optoelectronics short on the STMicroelectronics-AWS laser deal (Amazon-linked sales were about 26% of nine-month revenue, but an unnamed large cloud customer signed a multiyear supply agreement in November), GDS on Oracle's removal of contracts under the US remote-access chip rule (the rule dates from Nov 16 and the stock has already fallen sharply), ARKO on the 27.4% rise in November fuel-retailing margins in the producer price report (Lundberg showed retail margins down to 40.1 cents from 53.3 cents by Dec 4), US nitrogen producers on Qatar's one-third cut to Petronet's 2027 LNG (deliveries would still exceed current loadings), Spyre on Merck's TL1A colitis result (near its 52-week high), Congo's export limits on 45 copper producers (the largest miners are unaffected), the Panama Canal draft cut (announced Dec 3), and the First Majestic-Endeavour, Trimble and Rhythm deals (first-order). Open idea check: no new kill conditions confirmed in scoring data that run through the Dec 14 close; the Dec 4 fall in retail fuel margins is a risk to CASY, and the Section 232 battery notice covers inverters with no residential exclusion found (SEDG). Lennar reports after the close today (LEN, BLDR), Micron on Dec 17 (P) and Winnebago on Dec 18 (WGO)."
     }
   ],
   "ideas": [
@@ -1478,6 +1478,34 @@
       "priced_in": "Stellantis shares fell about 8% on Dec 14 while STRT rose 0.3% to $59.40, and no coverage opened during the scan named it. Part of the weakness is already expected: management assumed Detroit Three production would fall nearly 6% this fiscal year, and STRT is about 36% below its 52-week high of $93 and near its low of $57.01. Risks: cash of about $112 million is close to half of its $239 million market value and supports buybacks; content per Stellantis model is not disclosed, so the 22% figure is a simple proportion; thin trading can exaggerate moves; and the hit lands in the March quarter, after the horizon ends.",
       "kill": "Stellantis cancels or shortens the January downtime, Strattec raises its fiscal 2027 margin guidance or announces a large buyback or a takeover approach, or STRT beats SPY by more than 8% over the horizon.",
       "book": "Not AI-capex; a US auto-production short that diversifies the book."
+    },
+    {
+      "id": "2026-12-16-moly-cgau",
+      "published": "2026-12-16T07:31:27-05:00",
+      "theme": "Molybdenum supply gap",
+      "event": "Rio Tinto's Dec 14 year-end presentation forecast that molybdenum production at its Kennecott mine in Utah will fall about 85% in 2027 because of the mine plan sequence, after 4,900 tonnes in the first nine months of 2026.",
+      "source": {
+        "title": "Rio Tinto year-end investor presentation, slide 22 (SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000863064/000086306426000049/ex2yearendpresentation.htm"
+      },
+      "source2": {
+        "title": "Centerra Gold Thompson Creek feasibility study and US molybdenum plan",
+        "url": "https://s24.q4cdn.com/538403808/files/doc_news/Centerra-Gold-Announces-Thompson-Creek-Feasibility-Study-Results-and-Strategic-Plan-for-US-Molybdenum-Operations-Including-a-Restart--74SL7.pdf"
+      },
+      "chain": [
+        "At the nine-month pace Kennecott would produce about 6,500 tonnes in 2026, so an 85% drop removes roughly 5,600 tonnes (about 12 million pounds), equal to about 13% of 2025 US mine output of 41,300 tonnes.",
+        "The market was already tight: BMO expects a sixth straight annual deficit in 2027, and Rotterdam molybdenum oxide averaged $36.93 a pound on Dec 11, against $32.98 on average in the third quarter.",
+        "Centerra is restarting the Thompson Creek mine in Idaho, with first output due in mid-2027 and an average of about 13 million pounds a year after ramp-up, close to the volume Kennecott is losing.",
+        "Its study assumed $20 a pound, and each extra $1 adds about $62 million to the project's net present value, so Centerra Gold (CGAU), which does not hedge molybdenum, gains from a tighter 2027 market while most investors treat it as a gold and copper miner."
+      ],
+      "ticker": "CGAU",
+      "name": "Centerra Gold",
+      "side": "long",
+      "horizon": 20,
+      "conviction": 1,
+      "priced_in": "CGAU traded at $19.29 on the morning of Dec 15, up 0.9% on the day and about 6% above its Nov 25 close of $18.18; its Dec 15 close and Dec 16 pre-market quote could not be opened. The only coverage of the Kennecott forecast found in the scan was a Shanghai Metals Market brief on Dec 16. High molybdenum prices are already known and Centerra has said spot is well above its study price, so part of the benefit is priced. Risks: gold and copper still drive most of the value, and gold was down more than 1% early on Dec 16; Centerra's Langeloth roaster buys third-party concentrate, so scarcer US feed and higher prices raise its working capital (about $25 million per $5 a pound); whether Langeloth takes Kennecott material is not disclosed; Thompson Creek adds no revenue before mid-2027; and Freeport is reviewing molybdenum growth.",
+      "kill": "Rotterdam or Busan molybdenum oxide falls below $32 a pound, Rio Tinto raises its 2027 Kennecott molybdenum forecast, Centerra delays Thompson Creek's first production beyond mid-2027 or lifts its cost above $450 million, or CGAU trails SPY by more than 10% over the horizon.",
+      "book": "Not AI-capex; adds gold, copper and molybdenum exposure that diversifies the book."
     }
   ]
 }
