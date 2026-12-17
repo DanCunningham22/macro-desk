@@ -1,10 +1,6 @@
 {
-  "updated": "2026-12-16T07:31:27-05:00",
+  "updated": "2026-12-17T07:18:52-05:00",
   "scans": [
-    {
-      "date": "2026-10-14",
-      "summary": "Two themes. UnitedHealth says commercial medical cost trend is running above 11% and will persist into 2027; that is revenue for hospitals and a cost for employers that carry their workers' health risk through UnitedHealthcare, such as Insperity. Givaudan's fine fragrance sales grew about 31% in Q3, a supplier signal that perfume brands have not yet traded on."
-    },
     {
       "date": "2026-10-15",
       "summary": "No new ideas met the bar today. A hotter-than-expected September CPI (3.7%) pushed the 10-year above 5.25% and set off a global tech sell-off (SOX -4.5%, KOSPI about -8%, Nikkei about -5%), while CoreWeave bond yields above 15% and record Oracle CDS spread fears about debt-funded AI build-outs; the read-throughs examined (Mondi to Smurfit Westrock, CMC to Nucor, TSMC to GlobalFoundries, Ericsson and Softcat to memory suppliers) were either already priced, too small, or traded the same day in London. Morgan Stanley's equities growth of 41% trailed Goldman's 72%, closing out the kill condition on that idea."
@@ -120,6 +116,10 @@
     {
       "date": "2026-12-16",
       "summary": "One new idea. Rio Tinto's forecast of an 85% drop in Kennecott molybdenum output in 2027 is connected to Centerra Gold (CGAU), whose Idaho molybdenum mine restarts in mid-2027 with nearly the same annual volume. Examined and rejected: an Applied Optoelectronics short on the STMicroelectronics-AWS laser deal (Amazon-linked sales were about 26% of nine-month revenue, but an unnamed large cloud customer signed a multiyear supply agreement in November), GDS on Oracle's removal of contracts under the US remote-access chip rule (the rule dates from Nov 16 and the stock's move since then could not be verified), ARKO on the 27.4% rise in November fuel-retailing margins in the producer price report (Lundberg showed retail margins down to 40.1 cents from 53.3 cents by Dec 4), US nitrogen producers on Qatar's one-third cut to Petronet's 2027 LNG (deliveries would still exceed current loadings), Spyre on Merck's TL1A colitis result (near its 52-week high), Congo's export limits on 45 copper producers (the largest miners are unaffected), the Panama Canal draft cut (announced Dec 3), and the First Majestic-Endeavour, Trimble and Rhythm deals (first-order). Open idea check: no new kill conditions confirmed in scoring data that run through the Dec 14 close; the Dec 4 fall in retail fuel margins is a risk to CASY, and the Section 232 battery notice covers inverters with no residential exclusion found (SEDG). Lennar reports after the close today (LEN, BLDR), Micron on Dec 17 (P) and Winnebago on Dec 18 (WGO)."
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "One new idea. Lennar's 20% drop in orders, lower 2027 delivery plan and longer holding of optioned land are connected to Millrose Properties (MRP), its land banker, which gets 69% of revenue from Lennar, as a short. Examined and rejected: USA Rare Earth on Brazil's possible rare-earth export curbs (named in the coverage, already down about 5% on Dec 16, and its first-phase output is sold under a 15-year take-or-pay contract), Jazz Pharmaceuticals on Alkermes' idiopathic hypersomnia data (a direct competitor, and Phase 3 does not start until 2027), office-furniture peers on MillerKnoll's guidance cut (its North America contract orders rose 0.9%), Texas construction names on Samsung's $133 billion plan (timing of the three new fabs not disclosed, and it adds to AI-capex), Micron's $8.5 billion Apple agreement (first-order, with production in 2028), Qatar's LNG restart alongside new tanker attacks (opposing effects), and General Mills' results (first-order). America Movil's fall of about 10% before the open could not be explained from any page found. Open idea check: no new kill conditions confirmed; Lennar's orders and margin missed the levels that would have ended the LEN and BLDR shorts. At least nine ships were attacked around Hormuz from Dec 13 to 16, which is a risk to SPH and LPG, but reports on oil flows conflict and no current Kpler figure below 8 million b/d was found. Micron reports after the close today (P) and Winnebago on Dec 18 (WGO)."
     }
   ],
   "ideas": [
@@ -1506,6 +1506,34 @@
       "priced_in": "CGAU traded at $19.29 on the morning of Dec 15, up 0.9% on the day and about 6% above its Nov 25 close of $18.18; its Dec 15 close and Dec 16 pre-market quote could not be opened. The only coverage of the Kennecott forecast found in the scan was a Shanghai Metals Market brief on Dec 16. High molybdenum prices are already known and Centerra has said spot is well above its study price, so part of the benefit is priced. Risks: gold and copper still drive most of the value, and gold was down more than 1% early on Dec 16; Centerra's Langeloth roaster buys third-party concentrate, so scarcer US feed and higher prices raise its working capital (about $25 million per $5 a pound); whether Langeloth takes Kennecott material is not disclosed; Thompson Creek adds no revenue before mid-2027; and new mine supply elsewhere could narrow the deficit.",
       "kill": "Rotterdam or Busan molybdenum oxide falls below $32 a pound, Rio Tinto raises its 2027 Kennecott molybdenum forecast, Centerra delays Thompson Creek's first production beyond mid-2027 or lifts its cost above $450 million, or CGAU trails SPY by more than 10% over the horizon.",
       "book": "Not AI-capex; adds gold, copper and molybdenum exposure that diversifies the book."
+    },
+    {
+      "id": "2026-12-17-landbank-mrp",
+      "published": "2026-12-17T07:18:52-05:00",
+      "theme": "Homebuilder land banking",
+      "event": "Lennar reported on Dec 16 that fourth-quarter new orders fell 20% to 15,954 homes, planned about 70,000 deliveries for fiscal 2027, guided first-quarter gross margin to about 11%, and said slower sales mean homesites are being held longer under options, which raised land costs and contributed to impairments.",
+      "source": {
+        "title": "Lennar Reports Fourth Quarter and Fiscal 2026 Results",
+        "url": "https://investors.lennar.com/press-releases/2026/12-16-2026-213047809"
+      },
+      "source2": {
+        "title": "Millrose Properties Form 10-Q for the quarter ended Sep 30, 2026 (SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0002017206/000119312526447297/ck0002017206-20260930.htm"
+      },
+      "chain": [
+        "Lennar controls 97% of its 488,000 homesites through options and pending purchase contracts, so a slower sales pace leaves more land sitting with its land bankers for longer.",
+        "Millrose is the largest disclosed example: 122,213 of its 156,729 homesites and about $5.8 billion of its $9.2 billion of invested capital sit under Lennar agreements, and Lennar supplied 69% of third-quarter revenue.",
+        "Lennar is guiding to about 11% gross margin and 11% overhead, which leaves almost no homebuilding profit while it pays Millrose an average yield of 8.5%, so pressure to slow takedowns, renegotiate or drop weaker communities rises.",
+        "Millrose also needs takedown cash to bring debt down from about 36% of capital toward its 33% target, so Millrose Properties (MRP) carries Lennar's land risk with a thinner cushion than its fee income suggests."
+      ],
+      "ticker": "MRP",
+      "name": "Millrose Properties",
+      "side": "short",
+      "horizon": 10,
+      "conviction": 1,
+      "priced_in": "MRP was down 4.6% at $22.98 by 11:00 AM on Dec 16, after a weak homebuilder sentiment survey and before Lennar reported, and a Dec 17 notice listed an opening price of $22.88; no pre-market quote after the results could be opened. Lennar itself was down about 8% before the open on Dec 17. The stock already trades about 35% below its $35.24 book value, and Hunterbrook, which is short both stocks, published on the Lennar link in October, so the relationship is known and only the new guidance is fresh. Risks: slower takedowns keep option fees running for longer, which supports near-term earnings; no customer had terminated an agreement as of Sep 30; Millrose has a $250 million buyback authorization; the last quarterly dividend was $0.79, and a record date in early January would be a cost to a short; and the termination and deposit terms of the Lennar agreements could not be checked in this scan.",
+      "kill": "Millrose or Lennar states that 2027 takedown schedules and option terms are unchanged, Millrose raises its fourth-quarter AFFO guidance above $0.82-0.84 a share or announces large repurchases, the Freddie Mac 30-year mortgage rate falls below 6.75%, or MRP beats SPY by more than 8% over the horizon.",
+      "book": "Not AI-capex; a housing-credit short that diversifies the book but overlaps with the open LEN and BLDR shorts."
     }
   ]
 }
