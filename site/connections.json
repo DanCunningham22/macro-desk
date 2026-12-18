@@ -1,10 +1,6 @@
 {
-  "updated": "2026-12-17T07:18:52-05:00",
+  "updated": "2026-12-18T07:31:00-05:00",
   "scans": [
-    {
-      "date": "2026-10-15",
-      "summary": "No new ideas met the bar today. A hotter-than-expected September CPI (3.7%) pushed the 10-year above 5.25% and set off a global tech sell-off (SOX -4.5%, KOSPI about -8%, Nikkei about -5%), while CoreWeave bond yields above 15% and record Oracle CDS spread fears about debt-funded AI build-outs; the read-throughs examined (Mondi to Smurfit Westrock, CMC to Nucor, TSMC to GlobalFoundries, Ericsson and Softcat to memory suppliers) were either already priced, too small, or traded the same day in London. Morgan Stanley's equities growth of 41% trailed Goldman's 72%, closing out the kill condition on that idea."
-    },
     {
       "date": "2026-10-16",
       "summary": "Two new ideas, both shorts on policy news that broke after Thursday's close and has not been priced. A Fifth Circuit ruling against the body that runs the $9 billion Universal Service Fund threatens GCI, which gets about 40% of its revenue from the fund, and the stalled US-Mexico tariff talks delay demand from Ternium's auto and industrial customers. Read-throughs examined and rejected: auto dealers after the Penske buyout (peers already up 5-9%), FMC's price cuts to American Vanguard and Corteva (micro-cap, or already down), Zijin's Bisha zinc halt (about 0.05% of world supply), and the TSMC and ASML beats (a first-order link that adds to the AI-capex factor)."
@@ -120,6 +116,10 @@
     {
       "date": "2026-12-17",
       "summary": "One new idea. Lennar's 20% drop in orders, thin margin guidance and longer holding of optioned land are connected to Millrose Properties (MRP), its land banker, which gets 69% of revenue from Lennar, as a short. Examined and rejected: USA Rare Earth on Brazil's possible rare-earth export curbs (named in the coverage, already down about 5% on Dec 16, and its first-phase output is sold under a 15-year take-or-pay contract), Jazz Pharmaceuticals on Alkermes' idiopathic hypersomnia data (a direct competitor, and Phase 3 does not start until 2027), office-furniture peers on MillerKnoll's guidance cut (its North America contract orders rose 0.9%), Texas construction names on Samsung's $133 billion plan (timing of the three new fabs not disclosed, and it adds to AI-capex), Micron's $8.5 billion Apple agreement (first-order, with production in 2028), Qatar's LNG restart alongside new tanker attacks (opposing effects), and General Mills' results (first-order). America Movil's fall of about 10% before the open could not be explained from any page found. Open idea check: kill condition met for the ARM short, about 8.8% behind SPY through the Dec 16 close; Lennar's orders and margin missed the levels that would have ended the LEN and BLDR shorts. At least nine ships were attacked around Hormuz from Dec 13 to 16, which is a risk to SPH and LPG, but reports on oil flows conflict and no current Kpler figure below 8 million b/d was found. Micron reports after the close today (P) and Winnebago on Dec 18 (WGO)."
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "One new idea. Falling NAND spot prices, TrendForce's report that PC makers, module houses and phone brands are cutting 2027 memory purchases, and Micron's miss in mobile and client are connected to Silicon Motion (SIMO), whose controller sales and enlarged inventory depend on those buyers, as a short. Examined and rejected: Sandisk (already down about two-thirds from its high on NAND worries), Corsair (memory is 46% of sales, but falling chip costs with sticky retail RAM prices can widen module margins), tanker owners on the new Gulf attacks (heavily covered and already moved), US refiners on a wide Brent-WTI spread (Goldman expects Brent to ease in 2027), Super Micro on Micron's weaker Southeast Asian and neocloud demand (its largest customer is a single large data-center buyer and it denies any Megaspeed link), housing suppliers on the lowest single-family starts since 2020 (three housing shorts already open), Accenture peers (its guidance cut was currency only), and Korea's $7.6 billion payment for the Texas Project Star gas plant (already announced in September). Open idea check: kill condition met for the Everpure (P) long by its wording, since Micron reported NAND prices up in the low-20% range for September-November. Winnebago's motorhome revenue rose 0.3% but it cut its fiscal 2027 revenue guide to $2.55-2.70 billion, so the WGO short's kill condition was not met; towable revenue fell 26%."
     }
   ],
   "ideas": [
@@ -1111,7 +1111,7 @@
       "side": "long",
       "horizon": 20,
       "conviction": 1,
-      "priced_in": "TrendForce's 2027 forecast has been public since Nov 19 and NAND spot prices had already fallen more than 20%, so the direction is known; P closed at $106.15 on Nov 30, up about $14 in a week but about 33% below its 52-week high of $157.57, and its Dec 1-2 closes could not be opened. Management cut product prices for its January quarter and said share gains come before near-term margin, so part of any cost relief may go to customers, and the November decline was in MLC NAND rather than the enterprise grades Everpure uses.",
+      "priced_in": "TrendForce's 2027 forecast has been public since Nov 19 and NAND spot prices had already fallen more than 20%, so the direction is known; P closed at $106.15 on Nov 30, up about $14 in a week but about 33% below its 52-week high of $157.57, and its Dec 1-2 closes could not be opened. Management cut product prices for its January quarter and said share gains come before near-term margin, so part of any cost relief may go to customers, and the November decline was in MLC NAND rather than the enterprise grades Everpure uses. Update Dec 18: Kill condition met by its wording. Micron's Dec 17 results showed NAND prices up in the low-20% range sequentially in its September-November quarter. The underlying thesis still has support: TrendForce's 512Gb TLC wafer spot price fell to $9.375 on Dec 14, about 26% below its Nov 30 level, and TrendForce expects NAND contract prices to fall 0-5% in the first quarter of 2027.",
       "kill": "Micron's mid-December results or TrendForce's December contract data show NAND contract prices rising again, Everpure guides gross margin lower at its next update, or P trails SPY by more than 10% over the horizon.",
       "book": "Adds to the AI-capex factor through hyperscaler storage demand; no direct overlap with holdings."
     },
@@ -1534,6 +1534,34 @@
       "priced_in": "MRP was down 4.6% at $22.98 by 11:00 AM on Dec 16, after a weak homebuilder sentiment survey and before Lennar reported, and a Dec 17 notice listed an opening price of $22.88; no pre-market quote after the results could be opened. Lennar itself was down about 8% before the open on Dec 17. The stock already trades about 35% below its $35.24 book value, and Hunterbrook, which is short both stocks, published on the Lennar link in October, so the relationship is known and only the new guidance is fresh. Risks: slower takedowns keep option fees running for longer, which supports near-term earnings; no customer had terminated an agreement as of Sep 30; Millrose has a $250 million buyback authorization; the last quarterly dividend was $0.79, and a record date in early January would be a cost to a short; and the termination and deposit terms of the Lennar agreements could not be checked in this scan.",
       "kill": "Millrose or Lennar states that 2027 takedown schedules and option terms are unchanged, Millrose raises its fourth-quarter AFFO guidance above $0.82-0.84 a share or announces large repurchases, the Freddie Mac 30-year mortgage rate falls below 6.75%, or MRP beats SPY by more than 8% over the horizon.",
       "book": "Not AI-capex; a housing-credit short that diversifies the book but overlaps with the open LEN and BLDR shorts."
+    },
+    {
+      "id": "2026-12-18-memoryturn-simo",
+      "published": "2026-12-18T07:31:00-05:00",
+      "theme": "Consumer memory turn",
+      "event": "TrendForce reported on Dec 16 that 512Gb TLC NAND wafer spot prices fell 6.89% in a week to $9.375 amid excessively high inventory and extremely weak demand, and its DRAM bulletin said PC OEMs and module houses with piling inventory have cut 2027 purchase plans while smartphone brands plan to destock in early 2027; Micron reported on Dec 17 that its mobile and client business fell short of expectations.",
+      "source": {
+        "title": "TrendForce: Memory spot price update, DDR5 prices fall 5.28%, NAND price declines expected to moderate (Dec 16, 2026)",
+        "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/"
+      },
+      "source2": {
+        "title": "Silicon Motion results for the quarter ended Sep 30, 2026 (Form 6-K, SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001329394/000119312526436478/d135156dex991.htm"
+      },
+      "chain": [
+        "NAND spot prices are falling fast: the 512Gb TLC wafer price went from about $12.66 on Nov 30 to $9.375 on Dec 14, roughly 26% in two weeks, and TrendForce expects contract prices to fall 0-5% in the first quarter of 2027.",
+        "Buyers are cutting orders rather than restocking: TrendForce says PC OEMs and module houses have reduced 2027 purchases and phone brands will destock in early 2027, and Micron's mobile and client sales came in about 5% below estimates, with PC units seen down by a low double-digit rate and smartphones by mid-single digits in 2027.",
+        "Silicon Motion sells the controllers that module makers and phone brands build into client SSDs and eMMC/UFS storage; its eMMC+UFS controller sales already fell 10-15% quarter on quarter in the third quarter.",
+        "Silicon Motion (SIMO) also raised inventory to $871 million at Sep 30 from $673 million in June, about 1.6 times quarterly sales, while growing NAND-based Ferri and boot-drive solutions 75-80% in the quarter, so customer destocking and falling NAND prices threaten both its next guide and its inventory values."
+      ],
+      "ticker": "SIMO",
+      "name": "Silicon Motion Technology (ADR)",
+      "side": "short",
+      "horizon": 20,
+      "conviction": 1,
+      "priced_in": "SIMO fell from a 52-week high of $355 to about $211 by mid-October; no current quote could be opened, so its move since Micron's Dec 17 report is unknown (Micron was down about 5% before the open on Dec 18). The NAND spot slide is widely reported, but the link to Silicon Motion's controller volumes and inventory is less discussed. Risks: the fourth-quarter guide of $588-616 million (up 5-10% sequentially) is recent; management says NAND makers are leaving consumer controllers to it, and its enterprise MonTitan and AI boot-drive lines are scaling, which could offset consumer weakness; retail memory prices have stayed high even as chip prices fall, which can help module makers' margins; and the inventory mix between controllers and NAND is not disclosed.",
+      "kill": "TrendForce's January data show first-quarter 2027 NAND contract prices flat or rising, Silicon Motion reaffirms or raises its fourth-quarter outlook or guides first-quarter 2027 revenue up sequentially, or SIMO beats SPY by more than 10% over the horizon.",
+      "book": "A semiconductor short on consumer memory that partly hedges the book's AI-capex factor, though Silicon Motion's enterprise and AI controllers carry some of the same exposure."
     }
   ]
 }
