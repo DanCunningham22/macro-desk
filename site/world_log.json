@@ -1,15 +1,17 @@
 {
- "updated": "2026-12-21T12:37:16.583242+00:00",
+ "updated": "2026-12-21T20:28:13.352271+00:00",
  "log": [
-  "IMF: 35 countries",
-  "BIS policy rates: 33 areas",
+  "IMF/BIS: cached",
   "prices: 62 tickers",
   "wrote world.json (35 countries, 33 ETFs priced)",
-  "Comtrade Taiwan mirror 8507 failed: RuntimeError: Comtrade time budget used up",
   "Comtrade annual: 37/37 products have data",
+  "Comtrade call 85 failed: HTTPError: HTTP Error 400: Bad Request",
+  "Comtrade monthly 2603 failed: HTTPError: HTTP Error 400: Bad Request",
+  "Comtrade call 86 failed: HTTPError: HTTP Error 400: Bad Request",
+  "Comtrade monthly 7403 failed: HTTPError: HTTP Error 400: Bad Request",
   "Comtrade monthly: 0/37 products scanned this week, 0 shifts",
   "prices: 62 tickers",
   "wrote world.json (35 countries, 33 ETFs priced)",
-  "wrote trade.json (37 products, 0 shifts; Comtrade calls 78, failed 0)"
+  "wrote trade.json (37 products, 0 shifts; Comtrade calls 86, failed 2)"
  ]
 }
