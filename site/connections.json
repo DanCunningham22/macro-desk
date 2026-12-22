@@ -1,10 +1,6 @@
 {
-  "updated": "2026-12-21T07:21:14-05:00",
+  "updated": "2026-12-22T07:41:00-05:00",
   "scans": [
-    {
-      "date": "2026-10-19",
-      "summary": "Two new ideas. The US shadow-fleet proposal would free only about 24 sanctioned supertankers by Kpler's count, yet DHT gave back its whole gain from Q4 bookings at about three times Q3 spot rates; and China's September coal output fell 6.8% while Australian coal exporters rose 4-5% before US-listed Peabody had traded. Read-throughs examined and rejected: West Fraser's softwood duty cut (final rate close to the April preliminary), Aixtron's laser-tool orders to Veeco (Axcelis merger status unclear) and AXT, Disc Medicine's EPP trial win to Clinuvel (no liquid US listing), the Russia sanctions waiver to India (Indian stocks fell on the day), and TSMC's HBM base-die win (first-order, adds to the AI-capex factor). Centinela's strike settlement meets a second part of the SCCO kill condition."
-    },
     {
       "date": "2026-11-10",
       "summary": "No new ideas met the bar today; quote pages could not be opened during the scan, so no candidate could be checked for how much it had already moved. Themes examined: the oil war-premium collapse (Brent below $90 from $113 on Oct 30) against a still-tight physical market (US distillate stocks at a 23-year low, Gulf product exports about half of normal, QatarEnergy force majeure through December), the drone strike on Russia's Kirishi refinery (about 7% of Russian capacity, with diesel exports already banned), China's copper squeeze (SHFE stocks under one day of use, record Yangshan premium) with miners already up about 6%, Ionis's Tryngolza guidance cut as a read-through to Arrowhead (direction ambiguous), Sanmina's AI-rack guidance (adds to the AI-capex factor), NRG's 4.9 GW plant sale to LS Power (price not confirmed in the release), and SoftBank's $3.7 billion power-equipment write-down (supplier not named). None of the open ideas' kill conditions could be confirmed as met from sources opened today."
@@ -120,6 +116,10 @@
     {
       "date": "2026-12-21",
       "summary": "Three new ideas. Amazon's purchase of all of Beaver Valley's nuclear output is connected to PSEG (PEG), one of the few owners of large uncontracted PJM nuclear supply; the DEA judge's recommendation to keep adult-use marijuana in Schedule I is connected to landlord Innovative Industrial Properties (IIPR) as a short; and Houthi threats and strikes on Saudi Red Sea ports are connected to containership lessor Global Ship Lease (GSL). Examined and rejected: ACM Research on the Senate's chip-equipment export bill (tighter rules also push Chinese fabs toward its tools, so the direction is unclear), Mitek on Coinbase dropping identity vendor Au10tix (already up 5% on Dec 18 and 4% before the open, with the replacement vendor unnamed), Bloom Energy on the Project Jupiter pipeline delay (already linked in coverage), truck makers on the EPA's final 2027 engine rule (close to the July proposal), insulation makers on the LyondellBasell Channelview fire (no confirmed shortages), and the 10-day Los Bronces copper mine halt and Barrick's Reko Diq force majeure (little near-term supply effect). Open idea check: no new kill conditions confirmed. Samsung signed its $14.5 billion Modexus purchase on Dec 9 (AAON), the Freddie Mac 30-year rate is 7.15% (BLDR, MRP), Kpler put December oil flows through Hormuz at about 10.5 million b/d as of Dec 14 (LPG, SPH), and the Houston-Chiba LPG rate was about $211,000 a day on Dec 11, above the $190,000 level that would end the LPG short if it holds through Dec 31."
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "Two new ideas. Trane's purchase of Baltimore Aircoil at about 25 times trailing EBITDA, three weeks after Samsung's Modexus deal, is connected to SPX Technologies (SPXC), the main remaining US-listed independent cooling-tower maker; and the chip export bill's tool and servicing curbs on SMIC and Hua Hong are connected to UMC, a 22/28nm foundry that fell with the chip-equipment selloff. Examined and rejected: CarGurus on Capital One's Cars.com purchase (already up 4.8%), Century Aluminum on a possible Canada tariff deal (the Midwest premium already fell 18% and CENX 15% in a month), Centrus on the Amazon-Vistra-X-energy reactor plan (feasibility stage only), peers of Reckitt on Chinese social-commerce content curbs (scope of the rules could not be confirmed), crop-protection peers of FMC (its cash problem is largely company-specific), GlobalFoundries (less exposed to Chinese 28nm competition), and the 100% anthracite tariff (about $37 million of imports). Open idea check: no new kill conditions confirmed; Iran's claim that two tankers hit mines in Hormuz has not yet shown up in flow data relevant to the LPG and SPH ideas."
     }
   ],
   "ideas": [
@@ -1646,6 +1646,62 @@
       "priced_in": "GSL opened at $40.26 on Dec 18, below its 50-day average of $41.42 and its October level near $45, so the late-December escalation does not appear in the price. Coverage of the attacks has focused on oil and tankers. Far East-North Europe spot rates rose 15% in the week to Dec 18, but commentary ties much of that to congestion and capacity cuts. Risks: the Houthis have issued similar port warnings since Nov 25 and no confirmed attack on a merchant ship in the Red Sea was reported between Aug 24 and Dec 7; canal traffic was steady as of Dec 17; no carrier diversion was found in this scan; with 2027 almost fully chartered, the benefit is to sentiment and later renewals rather than near-term earnings; and fleet growth of about 6.8% is due in 2027.",
       "kill": "Maersk and Hapag-Lloyd move the AE1/NE2 service to Suez on Jan 14 as planned, a Saudi-Houthi ceasefire covers Red Sea ports, Far East-North Europe spot rates fall back below $4,000 per FEU, or GSL trails SPY by more than 8% over the horizon.",
       "book": "Unrelated to AI-capex: a shipping holding tied to Red Sea security that diversifies the book, although a wider Gulf conflict would hurt most other holdings."
+    },
+    {
+      "id": "2026-12-22-coolingtakeout-spxc",
+      "published": "2026-12-22T07:41:00-05:00",
+      "theme": "Cooling takeover value",
+      "event": "Trane Technologies agreed on Dec 21 to buy Baltimore Aircoil Company from Amsted Industries for $6.75 billion ($6.23 billion net of tax benefits), 16.3 times BAC's estimated fiscal 2027 adjusted EBITDA; data centers are about 61% of BAC's business mix.",
+      "source": {
+        "title": "Trane Technologies Form 8-K exhibit: Trane Technologies to acquire Baltimore Aircoil Company",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm"
+      },
+      "source2": {
+        "title": "Trane Technologies investor presentation on BAC (Form 8-K exhibit)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacinvestorde.htm"
+      },
+      "chain": [
+        "BAC's fiscal 2026 adjusted EBITDA was about $250 million on about $1.2 billion of sales, so the net price is roughly 25 times trailing EBITDA for a heat-rejection maker whose sales are forecast to rise about 50% in 2027, driven by data centers.",
+        "It is the second strategic purchase of a data-center cooling maker in three weeks, after Samsung's agreement to buy Modexus at about 31 times its EBITDA guidance.",
+        "With BAC moving inside Trane, the other chiller and HVAC makers that buy cooling towers and dry coolers lose an independent supplier, which leaves SPX's Marley as the main US-listed independent alternative.",
+        "SPX Technologies (SPXC), whose heating and cooling segment grew 22.3% organically last quarter, trades at about 16 times forward earnings, still 20% below where it began 2026, so the private-market mark implies room for a re-rating."
+      ],
+      "ticker": "SPXC",
+      "name": "SPX Technologies",
+      "side": "long",
+      "horizon": 20,
+      "conviction": 1,
+      "priced_in": "SPXC rose 5.2% to $159.58 on Dec 21 (coverage cited no company news), 10.8% over the week and 17.1% over the month, so part of the read-through is already in the price. It remains about 20% lower year to date and below its 200-day average near $195, at about 16.2 times forward earnings, while Wells Fargo, Truist, TD Cowen and JPMorgan cut price targets in December. Risks: SPX's HVAC segment also includes boilers and heating, so its data-center share is well below BAC's 61%; its segment margin fell to 23.0% from 24.4%; and higher rates (10-year above 5%) weigh on industrial multiples.",
+      "kill": "Samsung's Modexus purchase or Trane's BAC purchase is abandoned, SPX guides 2027 HVAC growth below 10% or reports falling cooling orders, or SPXC trails SPY by more than 8% over the horizon.",
+      "book": "Adds to the AI-capex factor and overlaps with VRT and the open AAON idea (same data-center cooling demand); not a diversifier."
+    },
+    {
+      "id": "2026-12-22-maturenode-umc",
+      "published": "2026-12-22T07:41:00-05:00",
+      "theme": "Mature-node relief",
+      "event": "The House passed the Export Controls Modernization Act 331-0 on Dec 21, a day after unanimous Senate approval, sending to the President a package that includes the MATCH Act's controls on chipmaking tools and their servicing for Chinese chipmakers; Applied Materials and Lam Research fell more than 4% before the Dec 22 open.",
+      "source": {
+        "title": "Interesting Engineering: US House passes semiconductor export-control bill to target China",
+        "url": "https://interestingengineering.com/ai-robotics/us-house-semiconductor-export-control-bill-china"
+      },
+      "source2": {
+        "title": "Business Model Analyst: Nvidia's scandal pushed a China chip bill. Nvidia isn't who pays most",
+        "url": "https://businessmodelanalyst.com/nvidia-scandal-china-chip-bill-toolmakers-pay/"
+      },
+      "chain": [
+        "The MATCH Act requires licenses to sell chokepoint tools to, and to service tools already installed at, covered Chinese chipmakers; the earlier draft named SMIC, Hua Hong, CXMT, YMTC and Huawei and banned immersion DUV lithography shipments anywhere in China.",
+        "China imported 95 DUV systems in 2025, while domestic DUV output is projected at about 5 systems in 2026 and 20 in 2027, so the bill mainly slows the 28nm-class capacity that SMIC and Hua Hong have been adding, the supply that has held down mature-node foundry prices.",
+        "UMC earns about 35% of its wafer revenue at 22/28nm and ran at 92% utilization in the third quarter, so slower Chinese expansion at those nodes supports its pricing and share.",
+        "United Microelectronics (UMC) instead fell 0.9% on Dec 21 and about 4% before the Dec 22 open with the chip-equipment selloff, pricing a constraint on its main competitors as a loss."
+      ],
+      "ticker": "UMC",
+      "name": "United Microelectronics",
+      "side": "long",
+      "horizon": 20,
+      "conviction": 1,
+      "priced_in": "UMC closed at $13.26 on Dec 21 and indicated $12.72 before the Dec 22 open, about 13 times trailing earnings. Coverage of the bill centers on Nvidia and the toolmakers; a Morgan Stanley note named Chinese toolmakers and memory makers as beneficiaries and saw limited near-term effect on mature logic above 40nm, so the foundry read-through is not the consensus view. Risks: the President has not said whether he will sign; the final text was not fully public, so the DUV and servicing terms rest on earlier drafts; UMC's own fab in Xiamen, China would face any China-wide tool limits; Chinese retaliation could hit Taiwan suppliers; and the effect on Chinese capacity builds over quarters, not weeks.",
+      "kill": "The President vetoes the bill or the final text drops the servicing and DUV provisions, SMIC or Hua Hong report unchanged 2027 capacity additions, UMC guides first-quarter 2027 prices or utilization lower in January, or UMC trails SPY by more than 10% over the horizon.",
+      "book": "Adds to the semiconductor factor alongside INTC (a constraint on Chinese foundry supply also helps Intel's foundry case), though mature-node demand is less tied to AI capex than the rest of the book."
     }
   ]
 }
