@@ -1,15 +1,13 @@
 {
- "updated": "2026-12-28T12:39:29.549711+00:00",
+ "updated": "2026-12-28T21:43:54.261270+00:00",
  "log": [
-  "IMF: 35 countries",
-  "BIS https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/\u2026 failed: HTTPError: HTTP Error 503: Service Unavailable",
-  "BIS https://stats.bis.org/api/v1/data/WS_CBPOL/M./all?lastNObser\u2026 failed: HTTPError: HTTP Error 503: Service Unavailable",
+  "IMF/BIS: cached",
   "prices: 62 tickers",
   "wrote world.json (35 countries, 33 ETFs priced)",
   "Comtrade annual: 37/37 products have data",
   "Comtrade monthly: 0/37 products scanned this week, 0 shifts",
   "prices: 62 tickers",
   "wrote world.json (35 countries, 33 ETFs priced)",
-  "wrote trade.json (37 products, 0 shifts; Comtrade calls 59, failed 0)"
+  "wrote trade.json (37 products, 0 shifts; Comtrade calls 75, failed 0)"
  ]
 }
