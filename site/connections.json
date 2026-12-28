@@ -1,10 +1,6 @@
 {
-  "updated": "2026-12-24T07:23:00-05:00",
+  "updated": "2026-12-28T07:23:00-05:00",
   "scans": [
-    {
-      "date": "2026-11-12",
-      "summary": "One new idea. Siemens reported triple-digit growth in data-center orders and electrification orders up 62%, a read-through to Powell Industries, which fell 28% in a month on post-midterm data-center fears and reports on Nov 16. Examined and rejected: Corteva's 31% drop in Latin American sales on Brazil credit stress (AGCO, Mosaic and FMC had already reported and repriced the same weakness), the Formosa Point Comfort polyethylene force majeure (unit and capacity unconfirmed, two weeks old), Hormuz mine strikes on tankers (no change in flows, which were already near zero), Nvidia's leadership crisis (first-order), India's ban on battery black-mass exports (no US-listed link) and Lithium Americas' 31% Thacker Pass cost increase (first-order). Most quote pages could not be opened; the open GE Vernova idea's kill condition has not hit."
-    },
     {
       "date": "2026-11-13",
       "summary": "One new idea. Applied Materials guided above consensus, put 2027 wafer-fab-equipment growth above 30% and said nearly all of its suppliers must add capacity, a read-through to subsystem maker Ultra Clean Holdings, which gets about 59% of revenue from Lam and Applied. Examined and rejected: Samsung's reported bid for Modine (first-order, peers unclear), Houthi claims of strikes on the East-West pipeline and Yanbu (unconfirmed, Brent already up 3.3%), a mine strike on a gas carrier east of Hormuz (Gulf LNG flows already near zero), the record LME aluminium backwardation (cash price fell and the 2027 balance is forecast in surplus), Nvidia's CEO exit and Nebius' capex raise (first-order). Quote pages and most web pages could not be opened after a fetch-permission timeout; open GE Vernova and Powell kill conditions could not be fully checked."
@@ -120,6 +116,10 @@
     {
       "date": "2026-12-24",
       "summary": "No new ideas published. Examined and rejected: Chile's extended suspension of Anglo American's Los Bronces mine (about 15,000 tonnes of lost copper over the announced 30 days per SMM, under 0.1% of world mine supply, and Anglo already rebounded), the White House review of white-collar offshoring (only a 45-day study and 90-day contractor review, and India's IT index already fell more than 2%), Imperial Brands backing the £40 Altria-Japan Tobacco proposal (the read-through to Altria's roughly 8% AB InBev stake has been public since late November), year-round E15 in the signed farm bill (ethanol RIN prices fell when the provision advanced on Dec 8), higher 2027 mature-node wafer prices at UMC, Powerchip and Vanguard (GlobalFoundries already rose about 8% on the UMC report), WhiteFiber's GPU-cloud pullback citing tighter credit (one small company), and Houthi and Iranian claims of strikes on Saudi energy sites and tankers near Hormuz (unconfirmed, and Brent fell about 3%). Open idea check: no new kill conditions confirmed; the President has not signed or vetoed the chip export bill and told the Wall Street Journal it would likely cause a trade war (UMC), and the tanker strike claims have not been matched by flow data (LPG, SPH)."
+    },
+    {
+      "date": "2026-12-28",
+      "summary": "No new ideas published. Examined and rejected: the chip export bill becoming law on Jan 1 without the President's signature (the China foundry read-through is already held in UMC, rare-earth names rose 5-13% overnight, and memory makers that would gain from service curbs on CXMT and YMTC carry direct Chinese retaliation risk), the Energy Department's Dec 23 proposal to review Chinese-linked transformers, inverters and grid batteries at 69 kV and above (case by case and called milder than feared, with Tesla and GE Vernova already named as beneficiaries and no clean US-listed transformer maker), Ares's $11-a-unit take-private of XPLR Infrastructure (a peer re-rating would need a second bid nothing points to), SK hynix's early HBM4E start, and the US strike on a Cuban naval shipyard and Houthi strikes on Jeddah power and port sites (no verified change in physical flows). Open idea check: no kill conditions confirmed; the chip bill was not vetoed and becomes law Jan 1 (UMC), China plans to reopen sulfuric acid exports on Jan 1, which supports cheaper sulfur (MOS), and new tanker strikes near Jubail and Oman have not been matched by flow data (LPG, SPH)."
     }
   ],
   "ideas": [
