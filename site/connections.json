@@ -1,10 +1,6 @@
 {
-  "updated": "2026-12-28T07:23:00-05:00",
+  "updated": "2026-12-29T07:15:00-05:00",
   "scans": [
-    {
-      "date": "2026-11-13",
-      "summary": "One new idea. Applied Materials guided above consensus, put 2027 wafer-fab-equipment growth above 30% and said nearly all of its suppliers must add capacity, a read-through to subsystem maker Ultra Clean Holdings, which gets about 59% of revenue from Lam and Applied. Examined and rejected: Samsung's reported bid for Modine (first-order, peers unclear), Houthi claims of strikes on the East-West pipeline and Yanbu (unconfirmed, Brent already up 3.3%), a mine strike on a gas carrier east of Hormuz (Gulf LNG flows already near zero), the record LME aluminium backwardation (cash price fell and the 2027 balance is forecast in surplus), Nvidia's CEO exit and Nebius' capex raise (first-order). Quote pages and most web pages could not be opened after a fetch-permission timeout; open GE Vernova and Powell kill conditions could not be fully checked."
-    },
     {
       "date": "2026-11-16",
       "summary": "Two new ideas. ULA's Vulcan failure grounds a second rocket Amazon relies on for its Leo constellation, while space stocks sold off in sympathy, a read toward SpaceX as the substitute launcher and Starlink's rival falling further behind; Richemont's jewelry miss came from the Gulf while its Americas sales rose 23%, yet US-focused Signet fell 3.6% the same day. Examined and rejected: a Pilgrim's Pride short on Tyson's weaker chicken outlook (JBS has proposed buying out minority holders, which sets a floor), a Century Aluminum short on EGA restarting 61% of its smelter cells (quotes could not be opened), Indonesia's single-gate coal exports and Prabowo's 70% state-benefit remark (policy dates from June, no new shipment disruption found), Samsung's reported bid for Modine as a read to nVent (sentiment only), and Tyson, Nvidia and the Anthropic IPO as first-order. Open GE Vernova, Powell and Ultra Clean kill conditions are not met; Powell reports after today's close."
@@ -120,6 +116,10 @@
     {
       "date": "2026-12-28",
       "summary": "No new ideas published. Examined and rejected: the chip export bill becoming law on Jan 1 without the President's signature (the China foundry read-through is already held in UMC, rare-earth names rose 5-13% overnight, and memory makers that would gain from service curbs on CXMT and YMTC carry direct Chinese retaliation risk), the Energy Department's Dec 23 proposal to review Chinese-linked transformers, inverters and grid batteries at 69 kV and above (case by case and called milder than feared, with Tesla and GE Vernova already named as beneficiaries and no clean US-listed transformer maker), Ares's $11-a-unit take-private of XPLR Infrastructure (a peer re-rating would need a second bid nothing points to), SK hynix's early HBM4E start, and the US strike on a Cuban naval shipyard and Houthi strikes on Jeddah power and port sites (no verified change in physical flows). Open idea check: no kill conditions confirmed; the chip bill was not vetoed and becomes law Jan 1 (UMC), China plans to reopen sulfuric acid exports on Jan 1, which supports cheaper sulfur (MOS), and new tanker strikes near Jubail and Oman have not been matched by flow data (LPG, SPH)."
+    },
+    {
+      "date": "2026-12-29",
+      "summary": "No new ideas published. Examined and rejected: the 14% one-day fall in January natural gas futures to $2.96 on warmer forecasts and near-record output (gas producers already fell about 4%, and a weather-driven move gives no durable edge to nitrogen or LNG exporters already priced on the Hormuz gap), Petroecuador's force majeure at the 110,000 b/d Esmeraldas refinery after floods (fuel dispatch has resumed and the volume is small for US Gulf exporters), China's 2027 tariff schedule (cuts on whisky, olive oil, niobium ferroalloys and lutetium-177 and restored duties on some LCD glass substrates, all too small or unspecified to move a US-listed name), and two more tankers struck near Oman on Dec 26 and 28 (tanker equities already price VLCC earnings near $700,000 a day). Open idea check: no kill conditions confirmed; Busan molybdenum oxide traded up to $38.90 a pound on Dec 24, above the $32 kill level (CGAU), the Houston-Chiba LPG rate fell to about $156,000 a day by Dec 18, below the $190,000 level (LPG), Asia-North Europe container rates were about $4,492 per FEU, above the $4,000 level (GSL), and the 10-year Treasury yield is about 5.03%, below the 5.25% level (PEG)."
     }
   ],
   "ideas": [
