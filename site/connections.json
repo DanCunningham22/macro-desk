@@ -1,10 +1,6 @@
 {
-  "updated": "2026-12-30T07:30:00-05:00",
+  "updated": "2026-12-31T07:41:00-05:00",
   "scans": [
-    {
-      "date": "2026-11-17",
-      "summary": "One new idea. Oil's 16% weekly drop and eight-month-low gasoline futures are widening the gap between pump and wholesale prices, a lagged margin gain for fuel retailer Murphy USA rather than the refiners and airlines the headlines focus on. Examined and rejected: a GDS short on the new BIS licence rule for AI chips in Malaysia, Singapore, Indonesia, Thailand and Brazil (GDS already fell 11% on Nov 12 on the same fear and DayOne's customer exposure could not be verified), a BioNTech read from the FDA's ivonescimab rejection (direction of the class read is ambiguous), Chevron's reported $5 billion Beacon Offshore deal as a comparable for Gulf producers (no valuation metrics found), the Highland Valley Copper strike (Teck is first-order and copper is at a four-month low), the FAA outage (first-order for airlines and L3Harris), and Samsung's foundry price rises (August news). Open idea check: Powell reported a $2.7 billion backlog and $710 million of orders, so its kill condition is not met; GE Vernova and Signet remain above their kill levels on Nov 16 closes; quote pages could not be opened this run."
-    },
     {
       "date": "2026-11-18",
       "summary": "Two new ideas. The FCC's plan to block new Chinese optical transceivers and Beijing's vow of countermeasures put AXT, which makes all its indium phosphide substrates in China under export permits, in the path of any retaliation, while the market bid up US optics makers; Nvidia's $390 billion of purchase commitments and a new SPIL packaging deal point to SPIL parent ASE Technology. Examined and rejected: Experian and CMS anti-fraud rule read-throughs (primary pages could not be opened), Russian refinery strikes (diesel ideas already failed as oil fell), lithium and iron ore lows (first-order), and the BNSF flood hit to J.B. Hunt (October event). Signet closed at $104.18 on Nov 17, triggering its kill; GE Vernova ($779.91) and Powell ($150.86) are above their kill levels."
@@ -120,6 +116,10 @@
     {
       "date": "2026-12-30",
       "summary": "No new ideas published. Examined and rejected: SK hynix's EUR 6.53 billion order for ASML DUV scanners disclosed Dec 30 (a first-order read for ASML, with deliveries running through 2028 and no clean US-listed second-order vehicle), Indonesia's Finance Ministry Regulation 95/2026 lifting the state take to 60% for designated miners (no companies have been designated yet, so any read-through to Freeport or seaborne coal exporters needs a second leap), the Federal Circuit's Dec 29 ruling for Moderna on the contingent $1.3 billion owed to Arbutus and Genevant (Roivant's share could not be confirmed), Anglo American's extended Los Bronces suspension (about 165,000 t a year, too small to move copper), the Dec 28 US strikes on Havana (cruise and airline moves were small and partly reversed), and Google's disclosed theft of Gemini model code (cybersecurity stocks already up 3-5%). Open idea check: no kill conditions confirmed; Samsung's agreement to buy Modexus was announced before Dec 31 (AAON), the export-control law takes effect without a veto (UMC), AE1's Suez return remains scheduled for Jan 14 (GSL), and the 10-year Treasury yield is about 5.08%, below the 5.25% level (PEG)."
+    },
+    {
+      "date": "2026-12-31",
+      "summary": "The Dec 30 proclamation putting a 15% tariff on imported refined copper from Jan 1, 2027 (30% from 2028) lifted COMEX copper about 16% and LME copper about 8% overnight, and Freeport, Trekor Metals and other miners jumped before the open. Two second-order ideas were published: a long in Ivanhoe Electric, whose Arizona cathode output is due as the 30% rate starts, and a short in Lennox, whose residential margins were already squeezed by copper costs. Examined and rejected: Freeport, Trekor, Hudbay and Southern Copper (already up 6-17%), the 26% Medicare increase for Cologuard Plus (no clean US-listed competitor), the one-year PAMA lab-cut delay in H.R. 2290 (expected annually), the Dec 28 fire at BOE's Tijuana TV plant (no verified customer link), and hawkish Fed minutes. Open idea check: no kill conditions confirmed; Samsung's Modexus agreement was announced before Dec 31 (AAON), and the Houston-Chiba LPG rate stayed below $190,000 a day (LPG)."
     }
   ],
   "ideas": [
@@ -1702,6 +1702,62 @@
       "priced_in": "UMC closed at $13.26 on Dec 21 and indicated $12.72 before the Dec 22 open, about 13 times trailing earnings. Coverage of the bill centers on Nvidia and the toolmakers; a Morgan Stanley note named Chinese toolmakers and memory makers as beneficiaries and saw limited near-term effect on mature logic above 40nm, so the foundry read-through is not the consensus view. Risks: the President has not said whether he will sign; the final text was not fully public, so the DUV and servicing terms rest on earlier drafts; UMC's own fab in Xiamen, China would face any China-wide tool limits; Chinese retaliation could hit Taiwan suppliers; and the effect on Chinese capacity builds over quarters, not weeks.",
       "kill": "The President vetoes the bill or the final text drops the servicing and DUV provisions, SMIC or Hua Hong report unchanged 2027 capacity additions, UMC guides first-quarter 2027 prices or utilization lower in January, or UMC trails SPY by more than 10% over the horizon.",
       "book": "Adds to the semiconductor factor alongside INTC (a constraint on Chinese foundry supply also helps Intel's foundry case), though mature-node demand is less tied to AI capex than the rest of the book."
+    },
+    {
+      "id": "2026-12-31-coppertariff-ie",
+      "published": "2026-12-31T07:41:00-05:00",
+      "theme": "Copper tariff",
+      "event": "A proclamation signed Dec 30 imposes a 15% tariff on imported refined copper (cathodes, wire bars, billets and unwrought alloys; ores, concentrates and scrap excluded) from Jan 1, 2027, rising to 30% on Jan 1, 2028; COMEX copper rose about 16% and LME copper about 8% overnight.",
+      "source": {
+        "title": "White House: Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+      },
+      "source2": {
+        "title": "Mining.com: New study gives Ivanhoe Electric's Santa Cruz copper project $1.4B value",
+        "url": "https://www.mining.com/new-study-gives-ivanhoe-electrics-santa-cruz-copper-project-1-4b-value/"
+      },
+      "chain": [
+        "The 30% rate from 2028 applies only to imported refined copper, so copper cathode made inside the US can sell at the tariff-inclusive COMEX price, while concentrate shipped abroad gets no benefit.",
+        "The US imported about $16.9 billion of refined copper in 2025, 16.5% of world imports, so the domestic cathode premium is set by importers paying the duty.",
+        "Ivanhoe Electric's Santa Cruz project in Arizona is designed to make about 72,000-75,000 tonnes a year of cathode on site, with first cathode planned around 2028-2029, the years the 30% rate is scheduled to apply.",
+        "At an LME price near $12,300 a tonne, a 30% premium on that output is worth roughly $250-300 million a year in revenue, against Ivanhoe Electric's (IE) market value of about $950 million."
+      ],
+      "ticker": "IE",
+      "name": "Ivanhoe Electric",
+      "side": "long",
+      "horizon": 20,
+      "conviction": 1,
+      "priced_in": "Freeport, which produces most US refined copper, traded about 14% higher before the Dec 31 open, and Trekor Metals (formerly Taseko), whose Arizona Florence mine already makes cathode, was up about 17% premarket, so producers with cathode output today are being re-rated first. IE's quote page showed a previous close of $5.92, about 72% below its 52-week high of $21.55 after a capital-cost increase to $1.43 billion, and no premarket trade; any open gap will be part of the entry price. The value of the tariff to IE lies in 2028 onward, which the market tends to price more slowly than current output. Risks: the proclamation lets countries that sign trade agreements by Jan 1, 2028 get the tariff paused or reduced, and Chile, Peru and Canada are expected to seek exemptions; IE still needs most of its project financing, so an equity raise is likely; development stocks move with copper prices, which could give back part of the overnight jump.",
+      "kill": "The US exempts Chile and Canada from the refined-copper tariff or cancels the 2028 step to 30%, Ivanhoe Electric delays first cathode beyond 2029 or sells equity below $5.92 a share, or IE trails SPY by more than 15% over the horizon.",
+      "book": "Adds a copper and commodity factor that is partly tied to AI-capex demand for power and data-center wiring, but it is a small-cap development name with little direct overlap with the book's holdings."
+    },
+    {
+      "id": "2026-12-31-coppertariff-lii",
+      "published": "2026-12-31T07:41:00-05:00",
+      "theme": "Copper tariff",
+      "event": "A proclamation signed Dec 30 imposes a 15% tariff on imported refined copper from Jan 1, 2027, rising to 30% in 2028; COMEX copper rose about 16% overnight, to roughly $6.40 a pound from about $5.50 at the Dec 30 close.",
+      "source": {
+        "title": "White House: Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
+      },
+      "source2": {
+        "title": "StockStory: Lennox Q3 deep dive - competitive pricing and inflation weigh on margins",
+        "url": "https://stockstory.org/us/stocks/nyse/lii/news/earnings-call/lii-q3-deep-dive-competitive-pricing-and-inflation-weigh-on-margins-recovery-plan-underway"
+      },
+      "chain": [
+        "Steel, copper and aluminum make up the bulk of Lennox's raw-material purchases, and residential air conditioners use copper in coils, tubing and compressors.",
+        "In the third quarter, when COMEX copper averaged $6.48 a pound, Lennox said tariffs and steel and copper inflation outpaced its prices in residential; its operating margin fell to 19.8% from 23% and it cut its 2026 guidance.",
+        "Copper's fall to about $5.50 by late December offered some relief into 2027, but the overnight jump takes COMEX back to about the third-quarter level just as Lennox prepares 2027 price increases while it defends residential share.",
+        "Lennox International (LII) reports fourth-quarter results and its 2027 outlook around Jan 27, within the horizon, when the higher copper cost would have to show up in guidance."
+      ],
+      "ticker": "LII",
+      "name": "Lennox International",
+      "side": "short",
+      "horizon": 20,
+      "conviction": 1,
+      "priced_in": "In India on Dec 31, air-conditioner maker Voltas fell 4.9% on the copper jump while cable makers rose, but US coverage of the tariff has centered on copper miners. LII closed at $343.69 on Dec 17, about 41% below its 52-week high of $587.27, and goes ex-dividend ($1.36) on Dec 31; much of the 2026 margin problem is already in the price. Risks: Lennox partly hedges metals with futures and fixed-price purchases, so the cost hit may arrive later than the January report; the domestic copper overhang (about 1.7 million tonnes of US stocks, roughly a year of consumption, per CRU) could pull COMEX back down; a short squeeze after a 41% fall; and the open AAON long carries the same copper cost exposure.",
+      "kill": "COMEX copper closes back below $5.60 a pound, Lennox guides 2027 adjusted EPS growth above 10% or higher residential margins at its January report, or LII beats SPY by more than 8% over the horizon.",
+      "book": "Diversifies: a residential-construction short with little AI-capex exposure; VRT faces the same copper cost but sells into data centers with stronger pricing."
     }
   ]
 }
